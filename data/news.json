@@ -1,301 +1,231 @@
 [
 {
 "rank": 1,
-"title": "Federal Jury Convicts Huawei on 10 Counts of Trade Secret Theft and Bank Fraud",
-"summary": "A Brooklyn federal jury found Huawei guilty of conspiring to steal U.S. trade secrets and defrauding banks regarding Iran sanctions, while acquitting it of racketeering. The verdict concludes an 11-week trial in a landmark U.S.-China technology dispute.",
-"published_at": "2026-11-25T15:00:00+05:30",
-"category": "Regulation",
-"popularity_basis": "Broadly covered across major global news outlets with major geopolitical and semiconductor supply-chain implications.",
+"title": "Major Tech Firms Urge Urgent Switch to Post-Quantum Encryption After NSA Warning",
+"summary": "OpenAI, Anthropic, Microsoft, Google, Apple, Amazon, Cloudflare, and Oracle issued a joint call for organizations to accelerate adoption of post-quantum cryptography following an NSA warning about AI-driven threats to encryption.",
+"published_at": "2026-12-03T13:51:00+05:30",
+"category": "Cybersecurity",
+"popularity_basis": "Broad international coverage across major outlets and high industry urgency due to coordinated action by leading AI and cloud providers.",
 "sources": [
 {
-"name": "TIME",
-"url": "[https://time.com/article/2026/11/25/huawei-guilty-crimes-fraud-conspiracy-sanctions-us-china/](https://time.com/article/2026/11/25/huawei-guilty-crimes-fraud-conspiracy-sanctions-us-china/)",
-"source_type": "news",
-"published_at": "2026-11-25T15:00:00+05:30"
-},
-{
 "name": "The Guardian",
-"url": "[https://www.theguardian.com/technology/2026/nov/24/huawei-china-convicted-deceiving-banks-stealing-us-trade-secrets](https://www.theguardian.com/technology/2026/nov/24/huawei-china-convicted-deceiving-banks-stealing-us-trade-secrets)",
+"url": "[https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption](https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption)",
 "source_type": "news",
-"published_at": "2026-11-25T06:35:00+05:30"
+"published_at": "2026-12-03T13:51:00+05:30"
 },
 {
-"name": "SDxCentral",
-"url": "[https://www.sdxcentral.com/news/jury-convicts-huawei-on-10-criminal-counts-of-bank-fraud-and-trade-secret-theft/](https://www.sdxcentral.com/news/jury-convicts-huawei-on-10-criminal-counts-of-bank-fraud-and-trade-secret-theft/)",
+"name": "Al Jazeera",
+"url": "[https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning](https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning)",
 "source_type": "news",
-"published_at": "2026-11-25T19:35:00+05:30"
+"published_at": "2026-12-03T12:30:00+05:30"
+},
+{
+"name": "The Economic Times",
+"url": "[https://enterpriseai.economictimes.indiatimes.com/news/industry/google-microsoft-openai-and-amazon-back-major-shift-to-quantum-proof-cybersecurity/136404399](https://enterpriseai.economictimes.indiatimes.com/news/industry/google-microsoft-openai-and-amazon-back-major-shift-to-quantum-proof-cybersecurity/136404399)",
+"source_type": "news",
+"published_at": "2026-12-03T12:30:00+05:30"
 }
 ]
 },
 {
 "rank": 2,
-"title": "Dell Q3 Revenue Doubles to $54.9 Billion on Surging AI Server Backlog",
-"summary": "Dell Technologies reported Q3 FY27 revenue of $54.94 billion, driven by $22 billion in AI-optimized server sales and a $132.3 billion backlog. The company raised its full-year revenue forecast to $202 billion and authorized a $25 billion share buyback.",
-"published_at": "2026-11-25T06:35:00+05:30",
-"category": "Enterprise Software",
-"popularity_basis": "Strong financial market impact and widespread coverage across business and tech media as a key barometer for enterprise AI hardware demand.",
+"title": "Lawmakers Say Nvidia General Counsel Contradicted CEO Jensen Huang in Testimony",
+"summary": "US House lawmakers reported that Nvidia's top lawyer Tim Teter contradicted CEO Jensen Huang during a closed-door congressional hearing investigating how restricted Nvidia AI chips reached China.",
+"published_at": "2026-12-03T07:08:00+05:30",
+"category": "Semiconductors",
+"popularity_basis": "High geopolitical and market significance surrounding US semiconductor export controls and congressional scrutiny of Nvidia.",
 "sources": [
 {
-"name": "Dell Technologies Investor Relations",
-"url": "[https://investors.delltechnologies.com/_assets/*270719a6457975cf4cdc96deae78c939/delltechnologies/db/3595/34778/performance_review/Q3_FY27_Performance_Review*.pdf](https://www.google.com/search?q=https%3A%2F%2Finvestors.delltechnologies.com%2F_assets%2F_270719a6457975cf4cdc96deae78c939%2Fdelltechnologies%2Fdb%2F3595%2F34778%2Fperformance_review%2FQ3_FY27_Performance_Review_.pdf)",
-"source_type": "company",
-"published_at": "2026-11-25T06:35:00+05:30"
+"name": "The Guardian",
+"url": "[https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang](https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang)",
+"source_type": "news",
+"published_at": "2026-12-03T07:08:00+05:30"
 },
 {
-"name": "AI Weekly",
-"url": "[https://aiweekly.co/alerts/dell-q3-revenue-doubles-to-549b-as-ai-server-backlog-hits-1323b-and-fy27](https://aiweekly.co/alerts/dell-q3-revenue-doubles-to-549b-as-ai-server-backlog-hits-1323b-and-fy27)",
+"name": "Business Standard",
+"url": "[https://www.business-standard.com/world-news/jensen-huang-to-testify-publicly-as-nvidia-scrutiny-deepens-on-capitol-hill-126120300268_1.html](https://www.business-standard.com/world-news/jensen-huang-to-testify-publicly-as-nvidia-scrutiny-deepens-on-capitol-hill-126120300268_1.html)",
 "source_type": "news",
-"published_at": "2026-11-25T06:35:00+05:30"
+"published_at": "2026-12-03T11:20:00+05:30"
 }
 ]
 },
 {
 "rank": 3,
-"title": "UK Cyber Agency Warns of Sharp Rise in AI-Driven Cyberattacks Since September",
-"summary": "The UK National Cyber Security Centre reported a marked increase in cyberattacks utilizing autonomous AI pen-testing frameworks like ARTEX and Cairn. The agency warned that AI is compressing vulnerability exploitation timelines and will likely aid ransomware attacks on critical infrastructure by 2028.",
-"published_at": "2026-11-25T09:06:00+05:30",
-"category": "Cybersecurity",
-"popularity_basis": "High industry significance with multiple cybersecurity and mainstream tech outlets highlighting official government warnings on offensive AI.",
+"title": "Accenture and Jio Platforms Announce $480 Million Autonomous Enterprise Joint Venture",
+"summary": "Accenture and Reliance's Jio Platforms agreed to invest $240 million each in an equal joint venture to build and sell autonomous enterprise operations software in the US and Europe by 2027.",
+"published_at": "2026-12-02T17:30:00+05:30",
+"category": "Enterprise Software",
+"popularity_basis": "Major cross-border enterprise partnership combining global consulting scale with telecom infrastructure and AI automation.",
 "sources": [
 {
-"name": "AI Weekly",
-"url": "[https://aiweekly.co/alerts/ncsc-flags-marked-rise-in-ai-driven-hacks-since-september](https://aiweekly.co/alerts/ncsc-flags-marked-rise-in-ai-driven-hacks-since-september)",
-"source_type": "news",
-"published_at": "2026-11-25T09:06:00+05:30"
+"name": "Accenture",
+"url": "[https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide](https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide)",
+"source_type": "company",
+"published_at": "2026-12-02T17:30:00+05:30"
 },
 {
-"name": "AI Weekly",
-"url": "[https://aiweekly.co/alerts/uk-ncsc-annual-review-logs-marked-rise-in-ai-driven-cyberattacks-since](https://aiweekly.co/alerts/uk-ncsc-annual-review-logs-marked-rise-in-ai-driven-cyberattacks-since)",
+"name": "Analytics India Magazine",
+"url": "[https://analyticsindiamag.com/ai-news/accenture-and-jio-commit-480-million-to-build-autonomous-enterprise-venture](https://analyticsindiamag.com/ai-news/accenture-and-jio-commit-480-million-to-build-autonomous-enterprise-venture)",
 "source_type": "news",
-"published_at": "2026-11-25T09:35:00+05:30"
+"published_at": "2026-12-02T17:58:00+05:30"
+},
+{
+"name": "ETV Bharat",
+"url": "[https://www.etvbharat.com/en/technology/jio-platforms-accenture-joint-venture-deal-reliance-group-jio-julia-sweet-akash-ambani-senthil-ramani-enn26120302063](https://www.etvbharat.com/en/technology/jio-platforms-accenture-joint-venture-deal-reliance-group-jio-julia-sweet-akash-ambani-senthil-ramani-enn26120302063)",
+"source_type": "news",
+"published_at": "2026-12-03T11:30:00+05:30"
 }
 ]
 },
 {
 "rank": 4,
-"title": "Major Smartphone Makers Cut 2027 Shipment Targets Amid Soaring Memory Prices",
-"summary": "Apple, Samsung, Xiaomi, Oppo, and Vivo have lowered their 2027 smartphone shipment targets due to severe DRAM and NAND supply shortages driven by AI data center demand. Memory chip price surges are squeezing consumer hardware margins across the industry.",
-"published_at": "2026-11-25T09:10:00+05:30",
-"category": "Semiconductors",
-"popularity_basis": "Significant cross-industry impact linking AI infrastructure bottlenecks directly to global consumer electronics supply.",
+"title": "Aikido Security Raises $370 Million Series C at $4 Billion Valuation",
+"summary": "Belgian AI-native cybersecurity startup Aikido Security closed a $370 million Series C led by PSG Equity, quadrupling its valuation to $4 billion to expand self-healing cloud and endpoint security tools.",
+"published_at": "2026-12-03T11:11:00+05:30",
+"category": "Startups",
+"popularity_basis": "One of Europe's largest cybersecurity funding rounds of 2026, reflecting rapid enterprise demand for AI-driven defense.",
 "sources": [
 {
-"name": "Business Standard",
-"url": "[https://www.business-standard.com/technology/tech-news/xiaomi-vivo-oppo-cut-2027-shipment-targets-as-memory-prices-soar-126112500230_1.html](https://www.business-standard.com/technology/tech-news/xiaomi-vivo-oppo-cut-2027-shipment-targets-as-memory-prices-soar-126112500230_1.html)",
+"name": "Dealroom",
+"url": "[https://dealroom.co/news/178233-aikido-security-raises-370m-at-4b-valuation-tops-europe-s-cyber-ranks/](https://dealroom.co/news/178233-aikido-security-raises-370m-at-4b-valuation-tops-europe-s-cyber-ranks/)",
 "source_type": "news",
-"published_at": "2026-11-25T10:50:00+05:30"
+"published_at": "2026-12-03T11:11:00+05:30"
 },
 {
-"name": "Analytics Insight",
-"url": "[https://www.analyticsinsight.net/news/smartphone-giants-cut-2027-shipment-targets-whats-driving-the-slowdown](https://www.analyticsinsight.net/news/smartphone-giants-cut-2027-shipment-targets-whats-driving-the-slowdown)",
+"name": "FinTech Global",
+"url": "[https://fintech.global/2026/12/03/aikido-raises-370m-to-outpace-ai-powered-attackers/](https://fintech.global/2026/12/03/aikido-raises-370m-to-outpace-ai-powered-attackers/)",
 "source_type": "news",
-"published_at": "2026-11-25T09:10:00+05:30"
+"published_at": "2026-12-03T14:43:00+05:30"
+},
+{
+"name": "FinSMEs",
+"url": "[https://www.finsmes.com/2026/12/aikido-security-raises-370m-in-series-c-funding.html](https://www.finsmes.com/2026/12/aikido-security-raises-370m-in-series-c-funding.html)",
+"source_type": "news",
+"published_at": "2026-12-03T14:47:00+05:30"
 }
 ]
 },
 {
 "rank": 5,
-"title": "Google Chrome Team Backs Mozilla Against Apple Over EU iOS Browser Engine Rules",
-"summary": "Google's Chrome developers publicly supported Mozilla in challenging Apple's Digital Markets Act compliance rules on iOS, calling requirements to ship separate browser apps unworkable. No third-party browser engine has launched on iOS in Europe nearly three years after the mandate.",
-"published_at": "2026-11-25T11:46:00+05:30",
-"category": "Big Tech",
-"popularity_basis": "Notable rare public alignment between browser rivals Google and Mozilla against Apple's platform restrictions under EU antitrust law.",
+"title": "Investigation Finds Planned European AI Data Centers Could Add 116 Million Tonnes of Emissions",
+"summary": "A cross-border analysis estimates that nearly 800 planned data centers across Europe could generate 116 million tonnes of additional annual carbon pollution by 2035, threatening EU climate targets.",
+"published_at": "2026-12-03T10:30:00+05:30",
+"category": "AI",
+"popularity_basis": "High policy and environmental impact with broad coverage examining the infrastructure footprint of AI expansion.",
 "sources": [
 {
-"name": "Business Standard",
-"url": "[https://www.business-standard.com/technology/tech-news/why-mozilla-wants-eu-to-challenge-apple-s-iphone-browser-restrictions-126112500297_1.html](https://www.business-standard.com/technology/tech-news/why-mozilla-wants-eu-to-challenge-apple-s-iphone-browser-restrictions-126112500297_1.html)",
+"name": "The Guardian",
+"url": "[https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution](https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution)",
 "source_type": "news",
-"published_at": "2026-11-25T11:46:00+05:30"
-},
-{
-"name": "The Times of India",
-"url": "[https://timesofindia.indiatimes.com/technology/tech-news/googles-chrome-team-takes-rival-mozillas-side-against-apple-over-unworkable-iphone-browser-rules-forcing-browsers-to-ship-separate-apps-and-re-acquire-users-is-/articleshow/136163679.cms](https://timesofindia.indiatimes.com/technology/tech-news/googles-chrome-team-takes-rival-mozillas-side-against-apple-over-unworkable-iphone-browser-rules-forcing-browsers-to-ship-separate-apps-and-re-acquire-users-is-/articleshow/136163679.cms)",
-"source_type": "news",
-"published_at": "2026-11-25T19:35:00+05:30"
+"published_at": "2026-12-03T10:30:00+05:30"
 }
 ]
 },
 {
 "rank": 6,
-"title": "OpenAI Reports GPT-6.2 Achieved 10.9% Wet-Lab Hit Rate in Protein Design",
-"summary": "OpenAI published research showing its general-purpose GPT-6.2 model designed 3D protein backbones that achieved a 10.9% binding success rate across 322 synthesized minibinders in laboratory tests. Specialized models were still used alongside GPT-6.2 for sequence optimization and candidate filtering.",
-"published_at": "2026-11-25T06:35:00+05:30",
-"category": "AI",
-"popularity_basis": "High scientific and AI industry interest as an early empirical demonstration of frontier general LLMs assisting wet-lab bioengineering.",
+"title": "China Broadcast Regulator Orders Crackdown on Formulaic AI Microdramas and Viewing Incentives",
+"summary": "China's National Radio and Television Administration directed short-video platforms to curb algorithmically boosted formulaic AI microdramas, enforce mandatory broadcast reviews, and end cash-for-watching incentives by year-end.",
+"published_at": "2026-12-03T08:30:00+05:30",
+"category": "Regulation",
+"popularity_basis": "Major regulatory intervention targeting AI-generated media volume and recommendation algorithms on major Chinese platforms.",
 "sources": [
 {
-"name": "OpenAI",
-"url": "[https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/)",
-"source_type": "company",
-"published_at": "2026-11-25T06:35:00+05:30"
+"name": "The Guardian",
+"url": "[https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas](https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas)",
+"source_type": "news",
+"published_at": "2026-12-03T08:30:00+05:30"
 },
 {
-"name": "AI Weekly",
-"url": "[https://aiweekly.co/alerts/openais-gpt-62-hits-109-wet-lab-rate-on-new-minibinders](https://aiweekly.co/alerts/openais-gpt-62-hits-109-wet-lab-rate-on-new-minibinders)",
+"name": "Superpower Daily",
+"url": "[https://superpowerdaily.com/posts/china-orders-microdrama-platforms-to-curb-formulaic-feeds-and-end-cash-for-watching](https://superpowerdaily.com/posts/china-orders-microdrama-platforms-to-curb-formulaic-feeds-and-end-cash-for-watching)",
 "source_type": "news",
-"published_at": "2026-11-25T06:35:00+05:30"
-},
-{
-"name": "explainx.ai",
-"url": "[https://explainx.ai/blog/openai-gpt-6-intrinsic-protein-design-onava-lab-binding-november-2026](https://explainx.ai/blog/openai-gpt-6-intrinsic-protein-design-onava-lab-binding-november-2026)",
-"source_type": "news",
-"published_at": "2026-11-25T06:35:00+05:30"
+"published_at": "2026-12-03T11:23:00+05:30"
 }
 ]
 },
 {
 "rank": 7,
-"title": "Tidal to Delete 29 Million Fully AI-Generated Tracks Starting December 9",
-"summary": "Music streaming platform Tidal announced it will remove tens of millions of wholly AI-generated songs and block future uploads starting December 9. The company said prior demonetization policies failed to stop mass uploads and artist impersonation.",
-"published_at": "2026-11-25T16:16:00+05:30",
-"category": "Consumer Technology",
-"popularity_basis": "Widespread consumer and creator economy attention as the first major music streamer to enact an outright ban on fully AI-made tracks.",
+"title": "Business Insider Cuts a Quarter of Staff Amid AI-Driven Search Traffic Decline",
+"summary": "Digital publisher Business Insider announced its third layoff round of 2026, cutting roughly 25 percent of its workforce as AI-generated search summaries erode referral traffic.",
+"published_at": "2026-12-03T01:31:00+05:30",
+"category": "AI",
+"popularity_basis": "High industry resonance illustrating the direct economic disruption of generative AI on digital media business models.",
 "sources": [
 {
-"name": "The Times of India",
-"url": "[https://timesofindia.indiatimes.com/technology/audio/tidal-will-remove-every-fully-ai-generated-song-from-december-9-deleting-29-million-tracks-and-blocking-new-ones-from-being-uploaded/articleshow/136158183.cms](https://timesofindia.indiatimes.com/technology/audio/tidal-will-remove-every-fully-ai-generated-song-from-december-9-deleting-29-million-tracks-and-blocking-new-ones-from-being-uploaded/articleshow/136158183.cms)",
+"name": "The Guardian",
+"url": "[https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai](https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai)",
 "source_type": "news",
-"published_at": "2026-11-25T16:16:00+05:30"
+"published_at": "2026-12-03T01:31:00+05:30"
 }
 ]
 },
 {
 "rank": 8,
-"title": "Three xAI Co-Founders Launch Startup Epochal to Train Forecasting AI on Web Archives",
-"summary": "Former xAI founding team members Guodong Zhang, Zihang Dai, and Manuel Kroiss launched Epochal, backed by $100 million from Zhang. Its Time Portal platform replays historical web states inside isolated Linux environments to train AI agents on event prediction.",
-"published_at": "2026-11-25T19:35:00+05:30",
+"title": "AI Data Startup Eon Raises $250 Million at $7 Billion Valuation",
+"summary": "Cloud backup and AI data management startup Eon secured $250 million led by Georgian at a $7 billion post-money valuation to help enterprises convert backup data into AI-ready context.",
+"published_at": "2026-12-02T17:30:00+05:30",
 "category": "Startups",
-"popularity_basis": "High venture capital and AI community interest driven by prominent xAI founders and a $100 million self-funded launch.",
+"popularity_basis": "Significant late-stage venture financing with backing from major institutional investors including Sequoia and Lightspeed.",
 "sources": [
 {
-"name": "The Rundown AI",
-"url": "[https://www.therundown.ai/news/epochal-time-portal-ai-forecasting](https://www.therundown.ai/news/epochal-time-portal-ai-forecasting)",
+"name": "TechCrunch",
+"url": "[https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/](https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/)",
 "source_type": "news",
-"published_at": "2026-11-25T19:35:00+05:30"
+"published_at": "2026-12-02T17:30:00+05:30"
+},
+{
+"name": "FinSMEs",
+"url": "[https://www.finsmes.com/2026/12/eon-raises-250m-in-funding-at-7-billion-post-money-valuation.html](https://www.finsmes.com/2026/12/eon-raises-250m-in-funding-at-7-billion-post-money-valuation.html)",
+"source_type": "news",
+"published_at": "2026-12-02T17:58:00+05:30"
 }
 ]
 },
 {
 "rank": 9,
-"title": "Meta's Muse Captures 51% of AI-Agent Shopping Orders as Amazon Talks Continue",
-"summary": "Transaction data from Forter Intelligence shows Meta's Muse handled 51% of AI-agent shopping orders ahead of Black Friday, outpacing Grok and ChatGPT. Amazon and Meta are reportedly discussing a deal to lift Amazon's blockade on Muse.",
-"published_at": "2026-11-25T10:36:00+05:30",
-"category": "AI",
-"popularity_basis": "Significant e-commerce and AI monetization implications ahead of peak holiday shopping.",
+"title": "Tiger Global in Talks to Back India's BharatPe at Steep Valuation Cut",
+"summary": "Tiger Global is reportedly in discussions to lead a roughly $100 million round for Indian fintech BharatPe at a steep discount, valuing the firm near $900 million for existing backers.",
+"published_at": "2026-12-03T10:30:00+05:30",
+"category": "Startups",
+"popularity_basis": "Notable valuation reset in India's fintech sector signaling shifting late-stage investor pricing.",
 "sources": [
 {
-"name": "AI Weekly",
-"url": "[https://aiweekly.co/alerts/metas-muse-took-51-of-ai-agent-shopping-orders-last-week](https://aiweekly.co/alerts/metas-muse-took-51-of-ai-agent-shopping-orders-last-week)",
+"name": "TechCrunch",
+"url": "[https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/](https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/)",
 "source_type": "news",
-"published_at": "2026-11-25T10:36:00+05:30"
-},
-{
-"name": "BigGo Finance",
-"url": "[https://finance.biggo.com/news/f0a4acbd-779a-4c98-a04d-80fe18072663](https://finance.biggo.com/news/f0a4acbd-779a-4c98-a04d-80fe18072663)",
-"source_type": "news",
-"published_at": "2026-11-25T14:05:00+05:30"
+"published_at": "2026-12-03T10:30:00+05:30"
 }
 ]
 },
 {
 "rank": 10,
-"title": "Google Opens Workspace Gateway for AI Agents with Mandatory Human Approval Controls",
-"summary": "Google made its Workspace Gateway for AI agents generally available, requiring dedicated OAuth client IDs and admin audit controls. While agents can draft content automatically, sending emails or changing Drive permissions requires explicit human confirmation.",
-"published_at": "2026-11-25T07:35:00+05:30",
-"category": "Enterprise Software",
-"popularity_basis": "High enterprise relevance as Google sets governance, security, and billing guardrails for third-party AI agents accessing productivity suites.",
+"title": "PwC Report Highlights AI System Security Gaps Among Indian Enterprises",
+"summary": "PwC's 2027 Global Digital Trust Insights India report found that 53 percent of Indian security leaders cite attacks on AI systems and 58 percent cite data poisoning as top preparedness gaps.",
+"published_at": "2026-12-03T11:58:00+05:30",
+"category": "Cybersecurity",
+"popularity_basis": "Relevant enterprise security benchmark highlighting emerging AI-specific vulnerabilities in India's digital sector.",
 "sources": [
 {
-"name": "BigGo Finance",
-"url": "[https://finance.biggo.com/news/ddac6969-3c7e-437a-b803-77f9da3d8b56](https://finance.biggo.com/news/ddac6969-3c7e-437a-b803-77f9da3d8b56)",
+"name": "VARINDIA",
+"url": "[https://www.varindia.com/news/India%E2%80%99s-Cybersecurity-Readiness-Under-Pressure](https://www.varindia.com/news/India%E2%80%99s-Cybersecurity-Readiness-Under-Pressure)",
 "source_type": "news",
-"published_at": "2026-11-25T07:35:00+05:30"
+"published_at": "2026-12-03T11:58:00+05:30"
 }
 ]
 },
 {
 "rank": 11,
-"title": "Anthropic Details How Claude Agents Migrated Messages API from Python to Rust",
-"summary": "Anthropic disclosed that autonomous Claude coding agents helped migrate its core production Messages API from Python to Rust without downtime or feature freezes. The announcement highlights advancing enterprise software engineering capabilities for AI agents.",
-"published_at": "2026-11-25T23:35:00+05:30",
-"category": "AI",
-"popularity_basis": "Strong developer community interest in real-world production infrastructure rewrites executed by AI coding agents.",
-"sources": [
-{
-"name": "Unite.AI",
-"url": "[https://www.unite.ai/anthropic-details-claude-assisted-rust-migration-of-messages-api/](https://www.unite.ai/anthropic-details-claude-assisted-rust-migration-of-messages-api/)",
-"source_type": "news",
-"published_at": "2026-11-25T23:35:00+05:30"
-}
-]
-},
-{
-"rank": 12,
-"title": "India Tightens Local Value Addition Rules for Government IT Hardware Procurement",
-"summary": "India's Ministry of Electronics and Information Technology revised domestic value addition rules across six IT hardware categories, including laptops and servers. Manufacturers must perform motherboard assembly and testing in India and can earn credit for domestic R&D.",
-"published_at": "2026-11-25T13:35:00+05:30",
+"title": "India and UK Discuss Bilateral AI Cooperation and Upcoming G20 Presidency",
+"summary": "Senior officials from India and the UK held discussions on strengthening bilateral cooperation in artificial intelligence governance, digital innovation, and priorities ahead of the upcoming G20 presidency.",
+"published_at": "2026-12-03T14:02:00+05:30",
 "category": "Regulation",
-"popularity_basis": "Major policy impact on global PC and server OEMs operating in India's public procurement market.",
+"popularity_basis": "Official diplomatic engagement shaping international AI policy alignment between major economies.",
 "sources": [
 {
-"name": "SJ Exim Services",
-"url": "[https://sjexim.services/2026/11/25/india-revises-local-content-rules-for-it-hardware-procurement/](https://sjexim.services/2026/11/25/india-revises-local-content-rules-for-it-hardware-procurement/)",
-"source_type": "news",
-"published_at": "2026-11-25T13:35:00+05:30"
-},
-{
-"name": "Communications Today",
-"url": "[https://www.communicationstoday.co.in/daily_newsletter/25-11-2026/](https://www.communicationstoday.co.in/daily_newsletter/25-11-2026/)",
-"source_type": "news",
-"published_at": "2026-11-25T06:35:00+05:30"
-}
-]
-},
-{
-"rank": 13,
-"title": "NIO Unveils WorldModel 3.0 Smart Driving and NOMI Intelligence 4.0",
-"summary": "At its NIO IN 2026 event, electric vehicle maker NIO introduced NIO WorldModel 3.0 for autonomous driving and NOMI Intelligence 4.0 for in-cabin AI. NWM 3.0 is scheduled to roll out to smart vehicle systems starting in December pending regulatory clearance.",
-"published_at": "2026-11-25T20:35:00+05:30",
-"category": "AI",
-"popularity_basis": "Notable automotive AI milestone from a major EV manufacturer deploying world-model architectures to production vehicles.",
-"sources": [
-{
-"name": "NIO",
-"url": "[https://www.nio.com/news/20261125001](https://www.nio.com/news/20261125001)",
-"source_type": "company",
-"published_at": "2026-11-25T20:35:00+05:30"
-}
-]
-},
-{
-"rank": 14,
-"title": "OpenAI Begins Testing Unified Chat and Work Usage Meter for Pro Subscribers",
-"summary": "OpenAI started rolling out a combined usage meter merging ChatGPT Chat and Work limits for a subset of Pro subscribers on November 25. The change streamlines quota tracking across conversational and workplace agent features.",
-"published_at": "2026-11-26T05:41:00+05:30",
-"category": "Consumer Technology",
-"popularity_basis": "Directly affects paid ChatGPT power users and reflects evolving subscription packaging for AI productivity tools.",
-"sources": [
-{
-"name": "Emergent",
-"url": "[https://emergent.sh/news/openai-merges-chatgpt-chat-work-into-one](https://emergent.sh/news/openai-merges-chatgpt-chat-work-into-one)",
-"source_type": "news",
-"published_at": "2026-11-26T05:41:00+05:30"
-}
-]
-},
-{
-"rank": 15,
-"title": "India and Ethiopia Sign First Bilateral Technology MoU at Tech Ethiopia 2026",
-"summary": "India and Ethiopia signed their first memorandum of understanding on technology cooperation during Tech Ethiopia 2026. The agreement aims to expand bilateral collaboration in digital infrastructure, IT services, and emerging technology ecosystems.",
-"published_at": "2026-11-25T16:35:00+05:30",
-"category": "Telecommunications",
-"popularity_basis": "Notable international digital diplomacy development expanding India's technology partnership footprint in East Africa.",
-"sources": [
-{
-"name": "India Technology News",
-"url": "[https://indiatechnologynews.in/india-ethiopia-technology-ties-gain-momentum-with-first-mou-at-tech-ethiopia-2026/](https://indiatechnologynews.in/india-ethiopia-technology-ties-gain-momentum-with-first-mou-at-tech-ethiopia-2026/)",
-"source_type": "news",
-"published_at": "2026-11-25T16:35:00+05:30"
+"name": "News On AIR",
+"url": "[https://newsonair.gov.in/india-uk-discuss-cooperation-in-artificial-intelligence-and-upcoming-g20-presidency/](https://newsonair.gov.in/india-uk-discuss-cooperation-in-artificial-intelligence-and-upcoming-g20-presidency/)",
+"source_type": "official",
+"published_at": "2026-12-03T14:02:00+05:30"
 }
 ]
 }
