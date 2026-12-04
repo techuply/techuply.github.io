@@ -1,231 +1,271 @@
 [
 {
 "rank": 1,
-"title": "Major Tech Firms Urge Urgent Switch to Post-Quantum Encryption After NSA Warning",
-"summary": "OpenAI, Anthropic, Microsoft, Google, Apple, Amazon, Cloudflare, and Oracle issued a joint call for organizations to accelerate adoption of post-quantum cryptography following an NSA warning about AI-driven threats to encryption.",
-"published_at": "2026-12-03T13:51:00+05:30",
+"title": "Major Tech Firms Urge Urgent Shift to Post-Quantum Encryption After NSA Warning",
+"summary": "Eight major technology companies, including OpenAI, Google, Microsoft, Apple, and Anthropic, issued a joint call for organizations to accelerate post-quantum cryptography adoption following an NSA warning about AI-related encryption vulnerabilities.",
+"published_at": "2026-12-03T15:54:00+05:30",
 "category": "Cybersecurity",
-"popularity_basis": "Broad international coverage across major outlets and high industry urgency due to coordinated action by leading AI and cloud providers.",
+"popularity_basis": "Widespread coverage across global news outlets and high industry urgency due to rare coordination among competing tech giants.",
 "sources": [
-{
-"name": "The Guardian",
-"url": "[https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption](https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption)",
-"source_type": "news",
-"published_at": "2026-12-03T13:51:00+05:30"
-},
 {
 "name": "Al Jazeera",
 "url": "[https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning](https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning)",
 "source_type": "news",
-"published_at": "2026-12-03T12:30:00+05:30"
+"published_at": "2026-12-03T13:47:00+05:30"
 },
 {
-"name": "The Economic Times",
-"url": "[https://enterpriseai.economictimes.indiatimes.com/news/industry/google-microsoft-openai-and-amazon-back-major-shift-to-quantum-proof-cybersecurity/136404399](https://enterpriseai.economictimes.indiatimes.com/news/industry/google-microsoft-openai-and-amazon-back-major-shift-to-quantum-proof-cybersecurity/136404399)",
+"name": "TIME",
+"url": "[https://time.com/article/2026/12/03/encryption-ai-cybersecurity-concerns/](https://time.com/article/2026/12/03/encryption-ai-cybersecurity-concerns/)",
 "source_type": "news",
-"published_at": "2026-12-03T12:30:00+05:30"
+"published_at": "2026-12-03T23:45:00+05:30"
+},
+{
+"name": "9to5Google",
+"url": "[https://9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push/](https://9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push/)",
+"source_type": "news",
+"published_at": "2026-12-03T19:40:00+05:30"
 }
 ]
 },
 {
 "rank": 2,
-"title": "Lawmakers Say Nvidia General Counsel Contradicted CEO Jensen Huang in Testimony",
-"summary": "US House lawmakers reported that Nvidia's top lawyer Tim Teter contradicted CEO Jensen Huang during a closed-door congressional hearing investigating how restricted Nvidia AI chips reached China.",
-"published_at": "2026-12-03T07:08:00+05:30",
+"title": "Nvidia CEO Jensen Huang Faces US Senate Grilling Over China Chip Smuggling",
+"summary": "Testifying before the US Senate Banking Committee, Nvidia CEO Jensen Huang acknowledged that AI chips are likely being smuggled into China and faced intense bipartisan questioning over his personal relationship with a Chinese executive.",
+"published_at": "2026-12-03T23:06:00+05:30",
 "category": "Semiconductors",
-"popularity_basis": "High geopolitical and market significance surrounding US semiconductor export controls and congressional scrutiny of Nvidia.",
+"popularity_basis": "High mainstream and tech media coverage driven by congressional scrutiny of US export controls and Nvidia leadership.",
 "sources": [
 {
-"name": "The Guardian",
-"url": "[https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang](https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang)",
-"source_type": "news",
-"published_at": "2026-12-03T07:08:00+05:30"
+"name": "U.S. Senate Committee on Banking, Housing, and Urban Affairs",
+"url": "[https://www.banking.senate.gov/download/huang-testimony-12-3-26](https://www.banking.senate.gov/download/huang-testimony-12-3-26)",
+"source_type": "official",
+"published_at": "2026-12-03T07:47:00+05:30"
 },
 {
-"name": "Business Standard",
-"url": "[https://www.business-standard.com/world-news/jensen-huang-to-testify-publicly-as-nvidia-scrutiny-deepens-on-capitol-hill-126120300268_1.html](https://www.business-standard.com/world-news/jensen-huang-to-testify-publicly-as-nvidia-scrutiny-deepens-on-capitol-hill-126120300268_1.html)",
+"name": "TechCrunch",
+"url": "[https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/](https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/)",
 "source_type": "news",
-"published_at": "2026-12-03T11:20:00+05:30"
+"published_at": "2026-12-03T23:06:00+05:30"
+},
+{
+"name": "The Indian Express",
+"url": "[https://indianexpress.com/article/world/world-news-live-updates-ukraine-russia-war-israel-government-iran-war-usa-10989256/](https://indianexpress.com/article/world/world-news-live-updates-ukraine-russia-war-israel-government-iran-war-usa-10989256/)",
+"source_type": "news",
+"published_at": "2026-12-04T07:20:00+05:30"
 }
 ]
 },
 {
 "rank": 3,
-"title": "Accenture and Jio Platforms Announce $480 Million Autonomous Enterprise Joint Venture",
-"summary": "Accenture and Reliance's Jio Platforms agreed to invest $240 million each in an equal joint venture to build and sell autonomous enterprise operations software in the US and Europe by 2027.",
-"published_at": "2026-12-02T17:30:00+05:30",
-"category": "Enterprise Software",
-"popularity_basis": "Major cross-border enterprise partnership combining global consulting scale with telecom infrastructure and AI automation.",
+"title": "Crypto Market Loses $200 Billion Amid AI Encryption Security Fears",
+"summary": "Bitcoin fell nearly 14 percent and global cryptocurrency market capitalization dropped below $2 trillion after urgent warnings from US agencies and tech firms regarding AI-driven threats to existing cryptographic protections.",
+"published_at": "2026-12-04T01:47:00+05:30",
+"category": "Cybersecurity",
+"popularity_basis": "Significant financial and technology market impact, triggering $1.86 billion in trader liquidations within 24 hours.",
 "sources": [
 {
-"name": "Accenture",
-"url": "[https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide](https://newsroom.accenture.com/news/2026/accenture-and-jio-to-establish-a-new-business-to-bring-autonomy-to-enterprises-worldwide)",
-"source_type": "company",
-"published_at": "2026-12-02T17:30:00+05:30"
+"name": "Daily Maverick",
+"url": "[https://www.dailymaverick.co.za/article/2026-12-03-crypto-market-value-plunges-below-2-trillion-after-big-tech-encryption-warning/](https://www.dailymaverick.co.za/article/2026-12-03-crypto-market-value-plunges-below-2-trillion-after-big-tech-encryption-warning/)",
+"source_type": "news",
+"published_at": "2026-12-04T01:47:00+05:30"
 },
 {
-"name": "Analytics India Magazine",
-"url": "[https://analyticsindiamag.com/ai-news/accenture-and-jio-commit-480-million-to-build-autonomous-enterprise-venture](https://analyticsindiamag.com/ai-news/accenture-and-jio-commit-480-million-to-build-autonomous-enterprise-venture)",
+"name": "New Straits Times",
+"url": "[https://www.nst.com.my/business/economy/2026/12/1591939/crypto-market-value-plunges-below-us2tril-after-big-tech](https://www.nst.com.my/business/economy/2026/12/1591939/crypto-market-value-plunges-below-us2tril-after-big-tech)",
 "source_type": "news",
-"published_at": "2026-12-02T17:58:00+05:30"
-},
-{
-"name": "ETV Bharat",
-"url": "[https://www.etvbharat.com/en/technology/jio-platforms-accenture-joint-venture-deal-reliance-group-jio-julia-sweet-akash-ambani-senthil-ramani-enn26120302063](https://www.etvbharat.com/en/technology/jio-platforms-accenture-joint-venture-deal-reliance-group-jio-julia-sweet-akash-ambani-senthil-ramani-enn26120302063)",
-"source_type": "news",
-"published_at": "2026-12-03T11:30:00+05:30"
+"published_at": "2026-12-04T05:47:00+05:30"
 }
 ]
 },
 {
 "rank": 4,
-"title": "Aikido Security Raises $370 Million Series C at $4 Billion Valuation",
-"summary": "Belgian AI-native cybersecurity startup Aikido Security closed a $370 million Series C led by PSG Equity, quadrupling its valuation to $4 billion to expand self-healing cloud and endpoint security tools.",
-"published_at": "2026-12-03T11:11:00+05:30",
-"category": "Startups",
-"popularity_basis": "One of Europe's largest cybersecurity funding rounds of 2026, reflecting rapid enterprise demand for AI-driven defense.",
+"title": "European Commission Preliminarily Finds Meta in Breach of Digital Services Act",
+"summary": "EU regulators preliminarily concluded that Meta violated the Digital Services Act by failing to adequately assess and mitigate scam advertisements on Facebook and Instagram, exposing the company to potential fines up to 6 percent of global turnover.",
+"published_at": "2026-12-03T16:47:00+05:30",
+"category": "Regulation",
+"popularity_basis": "Major regulatory enforcement action affecting two of the world's largest social media platforms.",
 "sources": [
 {
-"name": "Dealroom",
-"url": "[https://dealroom.co/news/178233-aikido-security-raises-370m-at-4b-valuation-tops-europe-s-cyber-ranks/](https://dealroom.co/news/178233-aikido-security-raises-370m-at-4b-valuation-tops-europe-s-cyber-ranks/)",
-"source_type": "news",
-"published_at": "2026-12-03T11:11:00+05:30"
+"name": "European Commission",
+"url": "[https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670)",
+"source_type": "regulatory",
+"published_at": "2026-12-03T16:47:00+05:30"
 },
 {
-"name": "FinTech Global",
-"url": "[https://fintech.global/2026/12/03/aikido-raises-370m-to-outpace-ai-powered-attackers/](https://fintech.global/2026/12/03/aikido-raises-370m-to-outpace-ai-powered-attackers/)",
+"name": "The Record",
+"url": "[https://therecord.media/ec-says-meta-likely-broke-law-scam-ads](https://therecord.media/ec-says-meta-likely-broke-law-scam-ads)",
 "source_type": "news",
-"published_at": "2026-12-03T14:43:00+05:30"
-},
-{
-"name": "FinSMEs",
-"url": "[https://www.finsmes.com/2026/12/aikido-security-raises-370m-in-series-c-funding.html](https://www.finsmes.com/2026/12/aikido-security-raises-370m-in-series-c-funding.html)",
-"source_type": "news",
-"published_at": "2026-12-03T14:47:00+05:30"
+"published_at": "2026-12-04T02:47:00+05:30"
 }
 ]
 },
 {
 "rank": 5,
-"title": "Investigation Finds Planned European AI Data Centers Could Add 116 Million Tonnes of Emissions",
-"summary": "A cross-border analysis estimates that nearly 800 planned data centers across Europe could generate 116 million tonnes of additional annual carbon pollution by 2035, threatening EU climate targets.",
-"published_at": "2026-12-03T10:30:00+05:30",
-"category": "AI",
-"popularity_basis": "High policy and environmental impact with broad coverage examining the infrastructure footprint of AI expansion.",
+"title": "Amazon Contracts 120 Additional Blue Origin Launches for Satellite Broadband Network",
+"summary": "Amazon signed an agreement for 120 New Glenn rocket launches starting in 2029 to deploy over 5,000 next-generation Amazon Leo broadband and direct-to-device satellites.",
+"published_at": "2026-12-04T01:47:00+05:30",
+"category": "Telecommunications",
+"popularity_basis": "One of the largest commercial space launch commitments ever signed, reshaping global satellite internet competition.",
 "sources": [
 {
-"name": "The Guardian",
-"url": "[https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution](https://www.theguardian.com/world/2026/dec/03/ai-datacentres-europe-annual-pollution)",
+"name": "SatNews",
+"url": "[https://satnews.com/2026/12/03/amazon-buys-120-new-glenn-launches-from-blue-origin-starting-in-2029/](https://satnews.com/2026/12/03/amazon-buys-120-new-glenn-launches-from-blue-origin-starting-in-2029/)",
 "source_type": "news",
-"published_at": "2026-12-03T10:30:00+05:30"
+"published_at": "2026-12-04T01:47:00+05:30"
+},
+{
+"name": "Broadband Breakfast",
+"url": "[https://broadbandbreakfast.com/amazon-locks-in-120-more-launches-with-blue-origin/](https://broadbandbreakfast.com/amazon-locks-in-120-more-launches-with-blue-origin/)",
+"source_type": "news",
+"published_at": "2026-12-04T03:47:00+05:30"
 }
 ]
 },
 {
 "rank": 6,
-"title": "China Broadcast Regulator Orders Crackdown on Formulaic AI Microdramas and Viewing Incentives",
-"summary": "China's National Radio and Television Administration directed short-video platforms to curb algorithmically boosted formulaic AI microdramas, enforce mandatory broadcast reviews, and end cash-for-watching incentives by year-end.",
-"published_at": "2026-12-03T08:30:00+05:30",
-"category": "Regulation",
-"popularity_basis": "Major regulatory intervention targeting AI-generated media volume and recommendation algorithms on major Chinese platforms.",
+"title": "Cloudflare Accelerates Full Post-Quantum Security Migration Deadline to 2027",
+"summary": "Citing AI-accelerated cryptographic research, Cloudflare moved its deadline forward by two years to transition all internal infrastructure, certificates, and customer-facing products to post-quantum security by the end of 2027.",
+"published_at": "2026-12-03T17:47:00+05:30",
+"category": "Cybersecurity",
+"popularity_basis": "High infrastructure relevance as Cloudflare handles a substantial share of global internet traffic.",
 "sources": [
 {
-"name": "The Guardian",
-"url": "[https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas](https://www.theguardian.com/world/2026/dec/03/china-clampdown-vulgar-ai-slop-microdramas)",
-"source_type": "news",
-"published_at": "2026-12-03T08:30:00+05:30"
+"name": "Cloudflare",
+"url": "[https://blog.cloudflare.com/project-quantum-leap/](https://blog.cloudflare.com/project-quantum-leap/)",
+"source_type": "company",
+"published_at": "2026-12-03T17:47:00+05:30"
 },
 {
-"name": "Superpower Daily",
-"url": "[https://superpowerdaily.com/posts/china-orders-microdrama-platforms-to-curb-formulaic-feeds-and-end-cash-for-watching](https://superpowerdaily.com/posts/china-orders-microdrama-platforms-to-curb-formulaic-feeds-and-end-cash-for-watching)",
+"name": "Trending Topics",
+"url": "[https://www.trendingtopics.eu/cloudflare-quantum-safe-2027/](https://www.trendingtopics.eu/cloudflare-quantum-safe-2027/)",
 "source_type": "news",
-"published_at": "2026-12-03T11:23:00+05:30"
+"published_at": "2026-12-03T18:47:00+05:30"
 }
 ]
 },
 {
 "rank": 7,
-"title": "Business Insider Cuts a Quarter of Staff Amid AI-Driven Search Traffic Decline",
-"summary": "Digital publisher Business Insider announced its third layoff round of 2026, cutting roughly 25 percent of its workforce as AI-generated search summaries erode referral traffic.",
-"published_at": "2026-12-03T01:31:00+05:30",
-"category": "AI",
-"popularity_basis": "High industry resonance illustrating the direct economic disruption of generative AI on digital media business models.",
+"title": "UK Announces Ransomware Payment Ban for Public Sector and Critical Infrastructure",
+"summary": "The British government unveiled plans under its National Cyber Action Plan to prohibit hospitals, schools, councils, and critical infrastructure operators from paying ransomware demands while mandating attack reporting for large firms.",
+"published_at": "2026-12-03T17:47:00+05:30",
+"category": "Regulation",
+"popularity_basis": "Landmark national cybersecurity policy shift aimed at disrupting ransomware economics.",
 "sources": [
 {
-"name": "The Guardian",
-"url": "[https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai](https://www.theguardian.com/media/2026/dec/02/business-insider-cut-staff-ai)",
+"name": "BleepingComputer",
+"url": "[https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/](https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/)",
 "source_type": "news",
-"published_at": "2026-12-03T01:31:00+05:30"
+"published_at": "2026-12-03T17:47:00+05:30"
+},
+{
+"name": "Dark Reading",
+"url": "[https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting](https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting)",
+"source_type": "news",
+"published_at": "2026-12-04T03:47:00+05:30"
 }
 ]
 },
 {
 "rank": 8,
-"title": "AI Data Startup Eon Raises $250 Million at $7 Billion Valuation",
-"summary": "Cloud backup and AI data management startup Eon secured $250 million led by Georgian at a $7 billion post-money valuation to help enterprises convert backup data into AI-ready context.",
-"published_at": "2026-12-02T17:30:00+05:30",
-"category": "Startups",
-"popularity_basis": "Significant late-stage venture financing with backing from major institutional investors including Sequoia and Lightspeed.",
+"title": "European Commission Internal IT Outage Disrupts Operations Amid Cyberattack Probe",
+"summary": "Core internal networks and VPN services at the European Commission suffered a major outage on Thursday, leaving thousands of staff unable to work while officials investigate potential links to an October cyberattack.",
+"published_at": "2026-12-03T17:47:00+05:30",
+"category": "Cybersecurity",
+"popularity_basis": "Significant operational disruption at a primary European governing institution with suspected cyber intrusion links.",
 "sources": [
 {
-"name": "TechCrunch",
-"url": "[https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/](https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/)",
+"name": "Cybersecurity News",
+"url": "[https://cybersecuritynews.com/european-commission-it-outage/](https://cybersecuritynews.com/european-commission-it-outage/)",
 "source_type": "news",
-"published_at": "2026-12-02T17:30:00+05:30"
+"published_at": "2026-12-03T17:47:00+05:30"
 },
 {
-"name": "FinSMEs",
-"url": "[https://www.finsmes.com/2026/12/eon-raises-250m-in-funding-at-7-billion-post-money-valuation.html](https://www.finsmes.com/2026/12/eon-raises-250m-in-funding-at-7-billion-post-money-valuation.html)",
+"name": "Security Affairs",
+"url": "[https://securityaffairs.com/204621/security/eu-commission-it-outage-leaves-thousands-unable-to-work.html](https://securityaffairs.com/204621/security/eu-commission-it-outage-leaves-thousands-unable-to-work.html)",
 "source_type": "news",
-"published_at": "2026-12-02T17:58:00+05:30"
+"published_at": "2026-12-04T05:47:00+05:30"
 }
 ]
 },
 {
 "rank": 9,
-"title": "Tiger Global in Talks to Back India's BharatPe at Steep Valuation Cut",
-"summary": "Tiger Global is reportedly in discussions to lead a roughly $100 million round for Indian fintech BharatPe at a steep discount, valuing the firm near $900 million for existing backers.",
-"published_at": "2026-12-03T10:30:00+05:30",
-"category": "Startups",
-"popularity_basis": "Notable valuation reset in India's fintech sector signaling shifting late-stage investor pricing.",
+"title": "Anthropic Announces Plans to Open Applied Frontier AI Lab in India in 2027",
+"summary": "Anthropic announced it will establish an applied frontier AI laboratory in India by early 2027 to collaborate with government agencies, research institutions, and nonprofits on public-sector and local-language applications.",
+"published_at": "2026-12-03T22:47:00+05:30",
+"category": "AI",
+"popularity_basis": "Broadly covered across Indian and international business media due to Anthropic's expanding footprint in India's AI market.",
 "sources": [
 {
-"name": "TechCrunch",
-"url": "[https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/](https://techcrunch.com/2026/12/02/tiger-global-in-talks-to-back-indias-bharatpe-at-a-steep-valuation-cut/)",
+"name": "Business Standard",
+"url": "[https://www.business-standard.com/technology/tech-news/anthropic-to-launch-frontier-ai-lab-in-india-to-support-development-goals-126120301477_1.html](https://www.business-standard.com/technology/tech-news/anthropic-to-launch-frontier-ai-lab-in-india-to-support-development-goals-126120301477_1.html)",
 "source_type": "news",
-"published_at": "2026-12-03T10:30:00+05:30"
+"published_at": "2026-12-03T22:47:00+05:30"
+},
+{
+"name": "Financial Express",
+"url": "[https://www.financialexpress.com/business/news-anthropic-to-set-up-frontier-ai-lab-in-india-early-next-year-4401046/](https://www.financialexpress.com/business/news-anthropic-to-set-up-frontier-ai-lab-in-india-early-next-year-4401046/)",
+"source_type": "news",
+"published_at": "2026-12-03T23:48:00+05:30"
 }
 ]
 },
 {
 "rank": 10,
-"title": "PwC Report Highlights AI System Security Gaps Among Indian Enterprises",
-"summary": "PwC's 2027 Global Digital Trust Insights India report found that 53 percent of Indian security leaders cite attacks on AI systems and 58 percent cite data poisoning as top preparedness gaps.",
-"published_at": "2026-12-03T11:58:00+05:30",
+"title": "Cisco Talos Uncovers AI-Assisted Hacking Campaign Scanning Over 656,000 Systems",
+"summary": "Cisco Talos researchers analyzed 15GB of data from an exposed server belonging to threat group UAT-10147, revealing an AI-assisted hacking campaign targeting 656,857 systems globally, with heavy activity in India and Asia-Pacific.",
+"published_at": "2026-12-03T23:47:00+05:30",
 "category": "Cybersecurity",
-"popularity_basis": "Relevant enterprise security benchmark highlighting emerging AI-specific vulnerabilities in India's digital sector.",
+"popularity_basis": "High technical significance illustrating real-world scale of AI-assisted cyber reconnaissance and exploitation.",
 "sources": [
 {
-"name": "VARINDIA",
-"url": "[https://www.varindia.com/news/India%E2%80%99s-Cybersecurity-Readiness-Under-Pressure](https://www.varindia.com/news/India%E2%80%99s-Cybersecurity-Readiness-Under-Pressure)",
+"name": "The420",
+"url": "[https://the420.in/cisco-uncovers-ai-assisted-hacking-campaign-targeting-over-6-56-lakh-systems-worldwide/](https://the420.in/cisco-uncovers-ai-assisted-hacking-campaign-targeting-over-6-56-lakh-systems-worldwide/)",
 "source_type": "news",
-"published_at": "2026-12-03T11:58:00+05:30"
+"published_at": "2026-12-03T23:47:00+05:30"
+},
+{
+"name": "Cisco Talos",
+"url": "[https://blog.talosintelligence.com/the-good-chocolate/](https://blog.talosintelligence.com/the-good-chocolate/)",
+"source_type": "research",
+"published_at": "2026-12-04T00:47:00+05:30"
 }
 ]
 },
 {
 "rank": 11,
-"title": "India and UK Discuss Bilateral AI Cooperation and Upcoming G20 Presidency",
-"summary": "Senior officials from India and the UK held discussions on strengthening bilateral cooperation in artificial intelligence governance, digital innovation, and priorities ahead of the upcoming G20 presidency.",
-"published_at": "2026-12-03T14:02:00+05:30",
-"category": "Regulation",
-"popularity_basis": "Official diplomatic engagement shaping international AI policy alignment between major economies.",
+"title": "UK and India Outline Deeper Bilateral Cooperation in Semiconductors and AI Security",
+"summary": "Speaking at the Global Technology Summit in New Delhi, UK AI Minister Kanishka Narayan detailed plans to pair British semiconductor R&D strengths with India's national semiconductor mission and AI security standards.",
+"published_at": "2026-12-03T18:46:14+05:30",
+"category": "Semiconductors",
+"popularity_basis": "Notable geopolitical tech alignment announced during India's flagship technology policy summit.",
 "sources": [
 {
-"name": "News On AIR",
-"url": "[https://newsonair.gov.in/india-uk-discuss-cooperation-in-artificial-intelligence-and-upcoming-g20-presidency/](https://newsonair.gov.in/india-uk-discuss-cooperation-in-artificial-intelligence-and-upcoming-g20-presidency/)",
+"name": "ANI News",
+"url": "[https://www.aninews.in/news/business/uk-india-focusing-on-semiconductor-ai-security-partnerships-says-uk-ai-minister-kanishka-narayan20261203184614/](https://www.aninews.in/news/business/uk-india-focusing-on-semiconductor-ai-security-partnerships-says-uk-ai-minister-kanishka-narayan20261203184614/)",
+"source_type": "news",
+"published_at": "2026-12-03T18:46:14+05:30"
+},
+{
+"name": "Press Information Bureau (Government of India)",
+"url": "[https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345031](https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345031)",
 "source_type": "official",
-"published_at": "2026-12-03T14:02:00+05:30"
+"published_at": "2026-12-03T11:47:00+05:30"
+}
+]
+},
+{
+"rank": 12,
+"title": "OpenAI and Future Renew Strategic Content Licensing Partnership for ChatGPT",
+"summary": "OpenAI and specialist media publisher Future renewed their multi-brand licensing agreement, ensuring content from over 150 publications including TechRadar and Tom's Guide remains integrated into ChatGPT.",
+"published_at": "2026-12-04T02:47:00+05:30",
+"category": "AI",
+"popularity_basis": "Significant commercial development in AI-publisher content licensing and search attribution.",
+"sources": [
+{
+"name": "Future plc",
+"url": "[https://futureplc.com/news/openai-and-future-renew-strategic-partnership-on-specialist-content/](https://futureplc.com/news/openai-and-future-renew-strategic-partnership-on-specialist-content/)",
+"source_type": "company",
+"published_at": "2026-12-04T02:47:00+05:30"
 }
 ]
 }
