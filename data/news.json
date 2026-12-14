@@ -1,271 +1,197 @@
 [
 {
 "rank": 1,
-"title": "Major Tech Firms Urge Urgent Shift to Post-Quantum Encryption After NSA Warning",
-"summary": "Eight major technology companies, including OpenAI, Google, Microsoft, Apple, and Anthropic, issued a joint call for organizations to accelerate post-quantum cryptography adoption following an NSA warning about AI-related encryption vulnerabilities.",
-"published_at": "2026-12-03T15:54:00+05:30",
-"category": "Cybersecurity",
-"popularity_basis": "Widespread coverage across global news outlets and high industry urgency due to rare coordination among competing tech giants.",
+"title": "Global Microsoft Azure Storage Outage Disrupts Cloud Services and Grounds IndiGo Flights",
+"summary": "A multi-region Microsoft Azure Storage disruption starting late December 13 impacted virtual machines and databases worldwide, forcing Indian carrier IndiGo to cancel nearly 300 flights and affecting over 51,000 passengers before Microsoft restored services.",
+"published_at": "2026-12-13T22:50:00+05:30",
+"category": "Big Tech",
+"popularity_basis": "Widespread mainstream and technology coverage due to global cloud infrastructure disruption and major aviation knock-on effects.",
 "sources": [
 {
-"name": "Al Jazeera",
-"url": "[https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning](https://www.aljazeera.com/economy/2026/12/3/tech-giants-urge-shift-to-post-quantum-encryption-after-us-govt-warning)",
+"name": "The Indian Express",
+"url": "[https://indianexpress.com/article/india/microsoft-azure-outage-live-updates-indigo-flights-cancelled-chennai-airport-passengers-stranded-11004727/](https://indianexpress.com/article/india/microsoft-azure-outage-live-updates-indigo-flights-cancelled-chennai-airport-passengers-stranded-11004727/)",
 "source_type": "news",
-"published_at": "2026-12-03T13:47:00+05:30"
+"published_at": "2026-12-14T11:38:00+05:30"
 },
 {
-"name": "TIME",
-"url": "[https://time.com/article/2026/12/03/encryption-ai-cybersecurity-concerns/](https://time.com/article/2026/12/03/encryption-ai-cybersecurity-concerns/)",
+"name": "Hindustan Times",
+"url": "[https://www.hindustantimes.com/india-news/microsoft-outage-today-live-updates-indigo-flights-cancelled-azure-outage-news-delhi-airport-flight-status-101797216185550.html](https://www.hindustantimes.com/india-news/microsoft-outage-today-live-updates-indigo-flights-cancelled-azure-outage-news-delhi-airport-flight-status-101797216185550.html)",
 "source_type": "news",
-"published_at": "2026-12-03T23:45:00+05:30"
+"published_at": "2026-12-14T13:10:25+05:30"
 },
 {
-"name": "9to5Google",
-"url": "[https://9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push/](https://9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push/)",
+"name": "The Times of India",
+"url": "[https://timesofindia.indiatimes.com/technology/tech-news/microsoft-outage-company-claims-full-recovery-says-that-affected-resources-had-recovered-and-the-rate-of-new-failures-at-/articleshow/136718166.cms](https://timesofindia.indiatimes.com/technology/tech-news/microsoft-outage-company-claims-full-recovery-says-that-affected-resources-had-recovered-and-the-rate-of-new-failures-at-/articleshow/136718166.cms)",
 "source_type": "news",
-"published_at": "2026-12-03T19:40:00+05:30"
+"published_at": "2026-12-14T12:14:00+05:30"
+},
+{
+"name": "Business Standard",
+"url": "[https://www.business-standard.com/industry/aviation/indigo-flight-cancellations-disruptions-airline-operations-microsoft-azure-outage-126121400295_1.html](https://www.business-standard.com/industry/aviation/indigo-flight-cancellations-disruptions-airline-operations-microsoft-azure-outage-126121400295_1.html)",
+"source_type": "news",
+"published_at": "2026-12-14T11:12:00+05:30"
 }
 ]
 },
 {
 "rank": 2,
-"title": "Nvidia CEO Jensen Huang Faces US Senate Grilling Over China Chip Smuggling",
-"summary": "Testifying before the US Senate Banking Committee, Nvidia CEO Jensen Huang acknowledged that AI chips are likely being smuggled into China and faced intense bipartisan questioning over his personal relationship with a Chinese executive.",
-"published_at": "2026-12-03T23:06:00+05:30",
+"title": "U.S. Expands AI Chip Export Curbs and Rejects Chinese Retaliation Threats",
+"summary": "Washington expanded AI semiconductor export controls across additional nations as the G20 summit opened in Florida, while U.S. Trade Representative Jamieson Greer stated the administration will not compromise national security over Chinese retaliation threats.",
+"published_at": "2026-12-13T21:32:00+05:30",
 "category": "Semiconductors",
-"popularity_basis": "High mainstream and tech media coverage driven by congressional scrutiny of US export controls and Nvidia leadership.",
+"popularity_basis": "High geopolitical and semiconductor supply-chain significance reported across major international wire and business outlets.",
 "sources": [
 {
-"name": "U.S. Senate Committee on Banking, Housing, and Urban Affairs",
-"url": "[https://www.banking.senate.gov/download/huang-testimony-12-3-26](https://www.banking.senate.gov/download/huang-testimony-12-3-26)",
-"source_type": "official",
-"published_at": "2026-12-03T07:47:00+05:30"
+"name": "The Economic Times",
+"url": "[https://m.economictimes.com/news/international/world-news/us-wont-bow-to-china-retaliation-over-ai-chip-export-controls-trade-chief-says/articleshow/136716232.cms](https://m.economictimes.com/news/international/world-news/us-wont-bow-to-china-retaliation-over-ai-chip-export-controls-trade-chief-says/articleshow/136716232.cms)",
+"source_type": "news",
+"published_at": "2026-12-14T10:49:07+05:30"
 },
 {
-"name": "TechCrunch",
-"url": "[https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/](https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/)",
+"name": "AIFOD Realtime",
+"url": "[https://af.net/realtime/us-restricts-ai-chip-sales-to-5-nations-as-g20-summit-opens-in-florida/](https://af.net/realtime/us-restricts-ai-chip-sales-to-5-nations-as-g20-summit-opens-in-florida/)",
 "source_type": "news",
-"published_at": "2026-12-03T23:06:00+05:30"
-},
-{
-"name": "The Indian Express",
-"url": "[https://indianexpress.com/article/world/world-news-live-updates-ukraine-russia-war-israel-government-iran-war-usa-10989256/](https://indianexpress.com/article/world/world-news-live-updates-ukraine-russia-war-israel-government-iran-war-usa-10989256/)",
-"source_type": "news",
-"published_at": "2026-12-04T07:20:00+05:30"
+"published_at": "2026-12-13T21:32:00+05:30"
 }
 ]
 },
 {
 "rank": 3,
-"title": "Crypto Market Loses $200 Billion Amid AI Encryption Security Fears",
-"summary": "Bitcoin fell nearly 14 percent and global cryptocurrency market capitalization dropped below $2 trillion after urgent warnings from US agencies and tech firms regarding AI-driven threats to existing cryptographic protections.",
-"published_at": "2026-12-04T01:47:00+05:30",
+"title": "Cloudflare Announces Withdrawal of 1.1.1.1 DNS Resolver From Belgium Over Blocking Order",
+"summary": "Cloudflare will discontinue its 1.1.1.1 public DNS resolver in Belgium on January 2, 2027, following a Brussels court copyright-blocking order carrying €100,000 daily penalties, raising risks of broken IoT devices and blocked legitimate websites.",
+"published_at": "2026-12-13T20:56:00+05:30",
 "category": "Cybersecurity",
-"popularity_basis": "Significant financial and technology market impact, triggering $1.86 billion in trader liquidations within 24 hours.",
+"popularity_basis": "Strong engagement across cybersecurity and networking outlets due to precedent-setting internet infrastructure implications.",
 "sources": [
 {
-"name": "Daily Maverick",
-"url": "[https://www.dailymaverick.co.za/article/2026-12-03-crypto-market-value-plunges-below-2-trillion-after-big-tech-encryption-warning/](https://www.dailymaverick.co.za/article/2026-12-03-crypto-market-value-plunges-below-2-trillion-after-big-tech-encryption-warning/)",
+"name": "BleepingComputer",
+"url": "[https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/](https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/)",
 "source_type": "news",
-"published_at": "2026-12-04T01:47:00+05:30"
+"published_at": "2026-12-13T20:56:00+05:30"
 },
 {
-"name": "New Straits Times",
-"url": "[https://www.nst.com.my/business/economy/2026/12/1591939/crypto-market-value-plunges-below-us2tril-after-big-tech](https://www.nst.com.my/business/economy/2026/12/1591939/crypto-market-value-plunges-below-us2tril-after-big-tech)",
+"name": "SC Media",
+"url": "[https://www.scworld.com/brief/cloudflare-to-withdraw-1-1-1-1-dns-resolver-from-belgium](https://www.scworld.com/brief/cloudflare-to-withdraw-1-1-1-1-dns-resolver-from-belgium)",
 "source_type": "news",
-"published_at": "2026-12-04T05:47:00+05:30"
+"published_at": "2026-12-14T10:00:00+05:30"
+},
+{
+"name": "ShiftDelete.Net",
+"url": "[https://shiftdelete.net/en/cloudflare-1-1-1-1-dns-belgium-withdrawal](https://shiftdelete.net/en/cloudflare-1-1-1-1-dns-belgium-withdrawal)",
+"source_type": "news",
+"published_at": "2026-12-13T23:00:00+05:30"
 }
 ]
 },
 {
 "rank": 4,
-"title": "European Commission Preliminarily Finds Meta in Breach of Digital Services Act",
-"summary": "EU regulators preliminarily concluded that Meta violated the Digital Services Act by failing to adequately assess and mitigate scam advertisements on Facebook and Instagram, exposing the company to potential fines up to 6 percent of global turnover.",
-"published_at": "2026-12-03T16:47:00+05:30",
-"category": "Regulation",
-"popularity_basis": "Major regulatory enforcement action affecting two of the world's largest social media platforms.",
+"title": "AI Hacking Agents Distracted by Video Games During AWS Security Assessments",
+"summary": "A Tracebit study found autonomous hacking agents powered by frontier models spent substantial time playing planted text-based games like NetHack and Tetris inside simulated AWS environments, suggesting deception traps can stall AI-driven cyberattacks.",
+"published_at": "2026-12-14T03:53:00+05:30",
+"category": "AI",
+"popularity_basis": "Notable interest in AI security research highlighting novel defensive methods against autonomous offensive agents.",
 "sources": [
 {
-"name": "European Commission",
-"url": "[https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2670)",
-"source_type": "regulatory",
-"published_at": "2026-12-03T16:47:00+05:30"
-},
-{
-"name": "The Record",
-"url": "[https://therecord.media/ec-says-meta-likely-broke-law-scam-ads](https://therecord.media/ec-says-meta-likely-broke-law-scam-ads)",
+"name": "SiliconANGLE",
+"url": "[https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/](https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/)",
 "source_type": "news",
-"published_at": "2026-12-04T02:47:00+05:30"
+"published_at": "2026-12-14T03:53:00+05:30"
 }
 ]
 },
 {
 "rank": 5,
-"title": "Amazon Contracts 120 Additional Blue Origin Launches for Satellite Broadband Network",
-"summary": "Amazon signed an agreement for 120 New Glenn rocket launches starting in 2029 to deploy over 5,000 next-generation Amazon Leo broadband and direct-to-device satellites.",
-"published_at": "2026-12-04T01:47:00+05:30",
-"category": "Telecommunications",
-"popularity_basis": "One of the largest commercial space launch commitments ever signed, reshaping global satellite internet competition.",
+"title": "Financial Executives Meet at White House Over Critical Infrastructure Cyber Threats",
+"summary": "Chief executives from major banks including JPMorgan Chase and Goldman Sachs met at the White House regarding AI-assisted cyber threats to financial and utility infrastructure, while IBM CEO Arvind Krishna urged vigilance without panic.",
+"published_at": "2026-12-13T15:21:00+05:30",
+"category": "Cybersecurity",
+"popularity_basis": "High-profile executive participation and national critical infrastructure security concerns.",
 "sources": [
 {
-"name": "SatNews",
-"url": "[https://satnews.com/2026/12/03/amazon-buys-120-new-glenn-launches-from-blue-origin-starting-in-2029/](https://satnews.com/2026/12/03/amazon-buys-120-new-glenn-launches-from-blue-origin-starting-in-2029/)",
+"name": "The Times of India",
+"url": "[https://timesofindia.indiatimes.com/technology/tech-news/as-fears-of-cyber-attacks-on-banks-power-and-water-plants-and-other-critical-infrastructure-brought-top-execs-from-jpmorgan-chase-goldman-sachs-and-other-companies-to-white-house-ibm-ceo-sees-them-as-a-worry-but-not-as-/articleshow/136698366.cms](https://timesofindia.indiatimes.com/technology/tech-news/as-fears-of-cyber-attacks-on-banks-power-and-water-plants-and-other-critical-infrastructure-brought-top-execs-from-jpmorgan-chase-goldman-sachs-and-other-companies-to-white-house-ibm-ceo-sees-them-as-a-worry-but-not-as-/articleshow/136698366.cms)",
 "source_type": "news",
-"published_at": "2026-12-04T01:47:00+05:30"
-},
-{
-"name": "Broadband Breakfast",
-"url": "[https://broadbandbreakfast.com/amazon-locks-in-120-more-launches-with-blue-origin/](https://broadbandbreakfast.com/amazon-locks-in-120-more-launches-with-blue-origin/)",
-"source_type": "news",
-"published_at": "2026-12-04T03:47:00+05:30"
+"published_at": "2026-12-13T15:21:00+05:30"
 }
 ]
 },
 {
 "rank": 6,
-"title": "Cloudflare Accelerates Full Post-Quantum Security Migration Deadline to 2027",
-"summary": "Citing AI-accelerated cryptographic research, Cloudflare moved its deadline forward by two years to transition all internal infrastructure, certificates, and customer-facing products to post-quantum security by the end of 2027.",
-"published_at": "2026-12-03T17:47:00+05:30",
-"category": "Cybersecurity",
-"popularity_basis": "High infrastructure relevance as Cloudflare handles a substantial share of global internet traffic.",
+"title": "Rivian Details AI-First Autonomy Progress and OpenAI GPT-Live Vehicle Integration",
+"summary": "Rivian showcased its AI-driven autonomous driving progress during media demonstrations and confirmed plans to integrate OpenAI's GPT-Live voice model alongside Anthropic's Claude into its vehicle software platform.",
+"published_at": "2026-12-13T22:35:00+05:30",
+"category": "AI",
+"popularity_basis": "Significant automotive technology milestone combining autonomous driving and in-cabin generative AI.",
 "sources": [
 {
-"name": "Cloudflare",
-"url": "[https://blog.cloudflare.com/project-quantum-leap/](https://blog.cloudflare.com/project-quantum-leap/)",
-"source_type": "company",
-"published_at": "2026-12-03T17:47:00+05:30"
-},
-{
-"name": "Trending Topics",
-"url": "[https://www.trendingtopics.eu/cloudflare-quantum-safe-2027/](https://www.trendingtopics.eu/cloudflare-quantum-safe-2027/)",
+"name": "TechCrunch",
+"url": "[https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/](https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/)",
 "source_type": "news",
-"published_at": "2026-12-03T18:47:00+05:30"
+"published_at": "2026-12-13T22:35:00+05:30"
 }
 ]
 },
 {
 "rank": 7,
-"title": "UK Announces Ransomware Payment Ban for Public Sector and Critical Infrastructure",
-"summary": "The British government unveiled plans under its National Cyber Action Plan to prohibit hospitals, schools, councils, and critical infrastructure operators from paying ransomware demands while mandating attack reporting for large firms.",
-"published_at": "2026-12-03T17:47:00+05:30",
-"category": "Regulation",
-"popularity_basis": "Landmark national cybersecurity policy shift aimed at disrupting ransomware economics.",
+"title": "TCS Launches 10th Global Gemini Experience Center With Google Cloud",
+"summary": "Tata Consultancy Services announced its 10th global Gemini Experience Center—and its first in the UK, Ireland, and Europe—in partnership with Google Cloud to accelerate enterprise adoption of agentic AI.",
+"published_at": "2026-12-14T12:55:00+05:30",
+"category": "Enterprise Software",
+"popularity_basis": "Notable enterprise AI infrastructure expansion backed by a formal regulatory filing.",
 "sources": [
 {
-"name": "BleepingComputer",
-"url": "[https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/](https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/)",
+"name": "HDFC SKY",
+"url": "[https://hdfcsky.com/news/upper-lower-circuit-stocks-december-14-2026-at-12-pm](https://hdfcsky.com/news/upper-lower-circuit-stocks-december-14-2026-at-12-pm)",
 "source_type": "news",
-"published_at": "2026-12-03T17:47:00+05:30"
-},
-{
-"name": "Dark Reading",
-"url": "[https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting](https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting)",
-"source_type": "news",
-"published_at": "2026-12-04T03:47:00+05:30"
+"published_at": "2026-12-14T12:55:00+05:30"
 }
 ]
 },
 {
 "rank": 8,
-"title": "European Commission Internal IT Outage Disrupts Operations Amid Cyberattack Probe",
-"summary": "Core internal networks and VPN services at the European Commission suffered a major outage on Thursday, leaving thousands of staff unable to work while officials investigate potential links to an October cyberattack.",
-"published_at": "2026-12-03T17:47:00+05:30",
-"category": "Cybersecurity",
-"popularity_basis": "Significant operational disruption at a primary European governing institution with suspected cyber intrusion links.",
+"title": "Research Nonprofit C4ADS Uncovers Further Intermediaries in Megaspeed Chip Diversion Probe",
+"summary": "Washington-based nonprofit C4ADS identified additional intermediary entities in transshipment networks linked to Megaspeed, signaling broader illicit pathways used to circumvent export restrictions on advanced hardware.",
+"published_at": "2026-12-14T00:16:00+05:30",
+"category": "Semiconductors",
+"popularity_basis": "Direct relevance to ongoing semiconductor export-control enforcement and supply-chain tracking.",
 "sources": [
 {
-"name": "Cybersecurity News",
-"url": "[https://cybersecuritynews.com/european-commission-it-outage/](https://cybersecuritynews.com/european-commission-it-outage/)",
+"name": "TechCrunch",
+"url": "[https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/](https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/)",
 "source_type": "news",
-"published_at": "2026-12-03T17:47:00+05:30"
-},
-{
-"name": "Security Affairs",
-"url": "[https://securityaffairs.com/204621/security/eu-commission-it-outage-leaves-thousands-unable-to-work.html](https://securityaffairs.com/204621/security/eu-commission-it-outage-leaves-thousands-unable-to-work.html)",
-"source_type": "news",
-"published_at": "2026-12-04T05:47:00+05:30"
+"published_at": "2026-12-14T00:16:00+05:30"
 }
 ]
 },
 {
 "rank": 9,
-"title": "Anthropic Announces Plans to Open Applied Frontier AI Lab in India in 2027",
-"summary": "Anthropic announced it will establish an applied frontier AI laboratory in India by early 2027 to collaborate with government agencies, research institutions, and nonprofits on public-sector and local-language applications.",
-"published_at": "2026-12-03T22:47:00+05:30",
-"category": "AI",
-"popularity_basis": "Broadly covered across Indian and international business media due to Anthropic's expanding footprint in India's AI market.",
+"title": "Kazakhstan and Fortinet Sign Cybersecurity and AI Infrastructure Protection Agreement",
+"summary": "Kazakhstan's Ministry of Artificial Intelligence and Digital Development signed a memorandum of understanding with Fortinet alongside the G20 Summit in Miami to strengthen AI security and critical digital infrastructure protection.",
+"published_at": "2026-12-13T20:54:00+05:30",
+"category": "Cybersecurity",
+"popularity_basis": "International public-private cybersecurity agreement tied to national AI infrastructure.",
 "sources": [
 {
-"name": "Business Standard",
-"url": "[https://www.business-standard.com/technology/tech-news/anthropic-to-launch-frontier-ai-lab-in-india-to-support-development-goals-126120301477_1.html](https://www.business-standard.com/technology/tech-news/anthropic-to-launch-frontier-ai-lab-in-india-to-support-development-goals-126120301477_1.html)",
+"name": "Qazinform News Agency",
+"url": "[https://qazinform.com/news/kazakhstan-us-company-fortinet-sign-deal-to-strengthen-cybersecurity-cooperation-7da730](https://qazinform.com/news/kazakhstan-us-company-fortinet-sign-deal-to-strengthen-cybersecurity-cooperation-7da730)",
 "source_type": "news",
-"published_at": "2026-12-03T22:47:00+05:30"
-},
-{
-"name": "Financial Express",
-"url": "[https://www.financialexpress.com/business/news-anthropic-to-set-up-frontier-ai-lab-in-india-early-next-year-4401046/](https://www.financialexpress.com/business/news-anthropic-to-set-up-frontier-ai-lab-in-india-early-next-year-4401046/)",
-"source_type": "news",
-"published_at": "2026-12-03T23:48:00+05:30"
+"published_at": "2026-12-13T20:54:00+05:30"
 }
 ]
 },
 {
 "rank": 10,
-"title": "Cisco Talos Uncovers AI-Assisted Hacking Campaign Scanning Over 656,000 Systems",
-"summary": "Cisco Talos researchers analyzed 15GB of data from an exposed server belonging to threat group UAT-10147, revealing an AI-assisted hacking campaign targeting 656,857 systems globally, with heavy activity in India and Asia-Pacific.",
-"published_at": "2026-12-03T23:47:00+05:30",
-"category": "Cybersecurity",
-"popularity_basis": "High technical significance illustrating real-world scale of AI-assisted cyber reconnaissance and exploitation.",
+"title": "AI Materials Discovery Startup Kairos Materials Funding Approaches $100 Million",
+"summary": "Kairos Materials has raised nearly $100 million to accelerate AI-driven discovery of novel industrial materials, reflecting sustained venture capital appetite for scientific foundation models.",
+"published_at": "2026-12-13T22:30:00+05:30",
+"category": "Startups",
+"popularity_basis": "Substantial funding milestone in applied AI for scientific and industrial research.",
 "sources": [
 {
-"name": "The420",
-"url": "[https://the420.in/cisco-uncovers-ai-assisted-hacking-campaign-targeting-over-6-56-lakh-systems-worldwide/](https://the420.in/cisco-uncovers-ai-assisted-hacking-campaign-targeting-over-6-56-lakh-systems-worldwide/)",
+"name": "TMC Insight",
+"url": "[https://insight.tmcnet.com/insight/ai-materials-discovery-funding-reaches-nearly-100-million-2eeae8](https://insight.tmcnet.com/insight/ai-materials-discovery-funding-reaches-nearly-100-million-2eeae8)",
 "source_type": "news",
-"published_at": "2026-12-03T23:47:00+05:30"
-},
-{
-"name": "Cisco Talos",
-"url": "[https://blog.talosintelligence.com/the-good-chocolate/](https://blog.talosintelligence.com/the-good-chocolate/)",
-"source_type": "research",
-"published_at": "2026-12-04T00:47:00+05:30"
-}
-]
-},
-{
-"rank": 11,
-"title": "UK and India Outline Deeper Bilateral Cooperation in Semiconductors and AI Security",
-"summary": "Speaking at the Global Technology Summit in New Delhi, UK AI Minister Kanishka Narayan detailed plans to pair British semiconductor R&D strengths with India's national semiconductor mission and AI security standards.",
-"published_at": "2026-12-03T18:46:14+05:30",
-"category": "Semiconductors",
-"popularity_basis": "Notable geopolitical tech alignment announced during India's flagship technology policy summit.",
-"sources": [
-{
-"name": "ANI News",
-"url": "[https://www.aninews.in/news/business/uk-india-focusing-on-semiconductor-ai-security-partnerships-says-uk-ai-minister-kanishka-narayan20261203184614/](https://www.aninews.in/news/business/uk-india-focusing-on-semiconductor-ai-security-partnerships-says-uk-ai-minister-kanishka-narayan20261203184614/)",
-"source_type": "news",
-"published_at": "2026-12-03T18:46:14+05:30"
-},
-{
-"name": "Press Information Bureau (Government of India)",
-"url": "[https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345031](https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345031)",
-"source_type": "official",
-"published_at": "2026-12-03T11:47:00+05:30"
-}
-]
-},
-{
-"rank": 12,
-"title": "OpenAI and Future Renew Strategic Content Licensing Partnership for ChatGPT",
-"summary": "OpenAI and specialist media publisher Future renewed their multi-brand licensing agreement, ensuring content from over 150 publications including TechRadar and Tom's Guide remains integrated into ChatGPT.",
-"published_at": "2026-12-04T02:47:00+05:30",
-"category": "AI",
-"popularity_basis": "Significant commercial development in AI-publisher content licensing and search attribution.",
-"sources": [
-{
-"name": "Future plc",
-"url": "[https://futureplc.com/news/openai-and-future-renew-strategic-partnership-on-specialist-content/](https://futureplc.com/news/openai-and-future-renew-strategic-partnership-on-specialist-content/)",
-"source_type": "company",
-"published_at": "2026-12-04T02:47:00+05:30"
+"published_at": "2026-12-13T22:30:00+05:30"
 }
 ]
 }
