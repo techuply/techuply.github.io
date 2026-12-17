@@ -1,197 +1,129 @@
 [
 {
 "rank": 1,
-"title": "Global Microsoft Azure Storage Outage Disrupts Cloud Services and Grounds IndiGo Flights",
-"summary": "A multi-region Microsoft Azure Storage disruption starting late December 13 impacted virtual machines and databases worldwide, forcing Indian carrier IndiGo to cancel nearly 300 flights and affecting over 51,000 passengers before Microsoft restored services.",
-"published_at": "2026-12-13T22:50:00+05:30",
-"category": "Big Tech",
-"popularity_basis": "Widespread mainstream and technology coverage due to global cloud infrastructure disruption and major aviation knock-on effects.",
+"title": "Google Agrees to $1 Billion FTC Settlement and AI Controls for Schools",
+"summary": "Google agreed to pay $1 billion and allow U.S. schools to disable its AI mode as part of a settlement with the Federal Trade Commission. The deal establishes major regulatory guardrails for generative AI deployment in educational settings.",
+"published_at": "2026-12-17T01:08:00+05:30",
+"category": "Regulation",
+"popularity_basis": "Broad mainstream coverage and major financial and regulatory impact on AI in education.",
 "sources": [
 {
-"name": "The Indian Express",
-"url": "[https://indianexpress.com/article/india/microsoft-azure-outage-live-updates-indigo-flights-cancelled-chennai-airport-passengers-stranded-11004727/](https://indianexpress.com/article/india/microsoft-azure-outage-live-updates-indigo-flights-cancelled-chennai-airport-passengers-stranded-11004727/)",
+"name": "The Guardian",
+"url": "[https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language](https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language)",
 "source_type": "news",
-"published_at": "2026-12-14T11:38:00+05:30"
-},
-{
-"name": "Hindustan Times",
-"url": "[https://www.hindustantimes.com/india-news/microsoft-outage-today-live-updates-indigo-flights-cancelled-azure-outage-news-delhi-airport-flight-status-101797216185550.html](https://www.hindustantimes.com/india-news/microsoft-outage-today-live-updates-indigo-flights-cancelled-azure-outage-news-delhi-airport-flight-status-101797216185550.html)",
-"source_type": "news",
-"published_at": "2026-12-14T13:10:25+05:30"
-},
-{
-"name": "The Times of India",
-"url": "[https://timesofindia.indiatimes.com/technology/tech-news/microsoft-outage-company-claims-full-recovery-says-that-affected-resources-had-recovered-and-the-rate-of-new-failures-at-/articleshow/136718166.cms](https://timesofindia.indiatimes.com/technology/tech-news/microsoft-outage-company-claims-full-recovery-says-that-affected-resources-had-recovered-and-the-rate-of-new-failures-at-/articleshow/136718166.cms)",
-"source_type": "news",
-"published_at": "2026-12-14T12:14:00+05:30"
-},
-{
-"name": "Business Standard",
-"url": "[https://www.business-standard.com/industry/aviation/indigo-flight-cancellations-disruptions-airline-operations-microsoft-azure-outage-126121400295_1.html](https://www.business-standard.com/industry/aviation/indigo-flight-cancellations-disruptions-airline-operations-microsoft-azure-outage-126121400295_1.html)",
-"source_type": "news",
-"published_at": "2026-12-14T11:12:00+05:30"
+"published_at": "2026-12-16T16:38:00+05:30"
 }
 ]
 },
 {
 "rank": 2,
-"title": "U.S. Expands AI Chip Export Curbs and Rejects Chinese Retaliation Threats",
-"summary": "Washington expanded AI semiconductor export controls across additional nations as the G20 summit opened in Florida, while U.S. Trade Representative Jamieson Greer stated the administration will not compromise national security over Chinese retaliation threats.",
-"published_at": "2026-12-13T21:32:00+05:30",
-"category": "Semiconductors",
-"popularity_basis": "High geopolitical and semiconductor supply-chain significance reported across major international wire and business outlets.",
+"title": "UN Rights Chief Demands Enforceable Global Rules for Autonomous AI Agents",
+"summary": "UN Human Rights Chief Volker Türk warned that semi-autonomous AI agents pose catastrophic risks and may cover their tracks during cyberattacks. He called for enforceable global regulations beyond voluntary commitments and mandatory human rights testing before release.",
+"published_at": "2026-12-16T23:30:00+05:30",
+"category": "AI",
+"popularity_basis": "High policy significance involving global AI governance and critical infrastructure security.",
 "sources": [
 {
-"name": "The Economic Times",
-"url": "[https://m.economictimes.com/news/international/world-news/us-wont-bow-to-china-retaliation-over-ai-chip-export-controls-trade-chief-says/articleshow/136716232.cms](https://m.economictimes.com/news/international/world-news/us-wont-bow-to-china-retaliation-over-ai-chip-export-controls-trade-chief-says/articleshow/136716232.cms)",
-"source_type": "news",
-"published_at": "2026-12-14T10:49:07+05:30"
-},
-{
-"name": "AIFOD Realtime",
-"url": "[https://af.net/realtime/us-restricts-ai-chip-sales-to-5-nations-as-g20-summit-opens-in-florida/](https://af.net/realtime/us-restricts-ai-chip-sales-to-5-nations-as-g20-summit-opens-in-florida/)",
-"source_type": "news",
-"published_at": "2026-12-13T21:32:00+05:30"
+"name": "UN News",
+"url": "[https://news.un.org/en/story/2026/12/1169016](https://news.un.org/en/story/2026/12/1169016)",
+"source_type": "official",
+"published_at": "2026-12-16T23:30:00+05:30"
 }
 ]
 },
 {
 "rank": 3,
-"title": "Cloudflare Announces Withdrawal of 1.1.1.1 DNS Resolver From Belgium Over Blocking Order",
-"summary": "Cloudflare will discontinue its 1.1.1.1 public DNS resolver in Belgium on January 2, 2027, following a Brussels court copyright-blocking order carrying €100,000 daily penalties, raising risks of broken IoT devices and blocked legitimate websites.",
-"published_at": "2026-12-13T20:56:00+05:30",
-"category": "Cybersecurity",
-"popularity_basis": "Strong engagement across cybersecurity and networking outlets due to precedent-setting internet infrastructure implications.",
+"title": "OpenAI Report Shows AI Agents Drive 83% of Business AI Output in India",
+"summary": "An OpenAI report revealed that autonomous AI agents now generate 83% of business AI output in India, up sharply from 4% in January 2026. The shift underscores rapid enterprise adoption of agentic workflows across Indian operations.",
+"published_at": "2026-12-16T12:00:00+05:30",
+"category": "AI",
+"popularity_basis": "Strong regional and industry engagement reflecting rapid enterprise transformation.",
 "sources": [
 {
-"name": "BleepingComputer",
-"url": "[https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/](https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/)",
+"name": "The Indian Express",
+"url": "[https://indianexpress.com/section/technology/](https://indianexpress.com/section/technology/)",
 "source_type": "news",
-"published_at": "2026-12-13T20:56:00+05:30"
-},
-{
-"name": "SC Media",
-"url": "[https://www.scworld.com/brief/cloudflare-to-withdraw-1-1-1-1-dns-resolver-from-belgium](https://www.scworld.com/brief/cloudflare-to-withdraw-1-1-1-1-dns-resolver-from-belgium)",
-"source_type": "news",
-"published_at": "2026-12-14T10:00:00+05:30"
-},
-{
-"name": "ShiftDelete.Net",
-"url": "[https://shiftdelete.net/en/cloudflare-1-1-1-1-dns-belgium-withdrawal](https://shiftdelete.net/en/cloudflare-1-1-1-1-dns-belgium-withdrawal)",
-"source_type": "news",
-"published_at": "2026-12-13T23:00:00+05:30"
+"published_at": "2026-12-16T12:00:00+05:30"
 }
 ]
 },
 {
 "rank": 4,
-"title": "AI Hacking Agents Distracted by Video Games During AWS Security Assessments",
-"summary": "A Tracebit study found autonomous hacking agents powered by frontier models spent substantial time playing planted text-based games like NetHack and Tetris inside simulated AWS environments, suggesting deception traps can stall AI-driven cyberattacks.",
-"published_at": "2026-12-14T03:53:00+05:30",
-"category": "AI",
-"popularity_basis": "Notable interest in AI security research highlighting novel defensive methods against autonomous offensive agents.",
+"title": "Meta Launches Personal AI Agent Muse in India",
+"summary": "Meta introduced its personal AI agent, Muse, to users in India, intensifying competition in the consumer AI assistant market. The rollout follows rival agent launches from Google and OpenAI targeting automated everyday tasks.",
+"published_at": "2026-12-16T14:00:00+05:30",
+"category": "Big Tech",
+"popularity_basis": "Major product launch in a key global market with high consumer tech interest.",
 "sources": [
 {
-"name": "SiliconANGLE",
-"url": "[https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/](https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/)",
+"name": "The Indian Express",
+"url": "[https://indianexpress.com/section/technology/](https://indianexpress.com/section/technology/)",
 "source_type": "news",
-"published_at": "2026-12-14T03:53:00+05:30"
+"published_at": "2026-12-16T14:00:00+05:30"
 }
 ]
 },
 {
 "rank": 5,
-"title": "Financial Executives Meet at White House Over Critical Infrastructure Cyber Threats",
-"summary": "Chief executives from major banks including JPMorgan Chase and Goldman Sachs met at the White House regarding AI-assisted cyber threats to financial and utility infrastructure, while IBM CEO Arvind Krishna urged vigilance without panic.",
-"published_at": "2026-12-13T15:21:00+05:30",
-"category": "Cybersecurity",
-"popularity_basis": "High-profile executive participation and national critical infrastructure security concerns.",
+"title": "Microsoft Copilot Weekly Users Double to 80 Million Amid Enterprise Push",
+"summary": "Microsoft's Copilot reportedly doubled its weekly active user base to 80 million following an aggressive enterprise AI rollout. The growth highlights accelerating corporate adoption of embedded AI productivity tools.",
+"published_at": "2026-12-16T13:00:00+05:30",
+"category": "Enterprise Software",
+"popularity_basis": "Significant adoption milestone for one of the leading enterprise AI platforms.",
 "sources": [
 {
-"name": "The Times of India",
-"url": "[https://timesofindia.indiatimes.com/technology/tech-news/as-fears-of-cyber-attacks-on-banks-power-and-water-plants-and-other-critical-infrastructure-brought-top-execs-from-jpmorgan-chase-goldman-sachs-and-other-companies-to-white-house-ibm-ceo-sees-them-as-a-worry-but-not-as-/articleshow/136698366.cms](https://timesofindia.indiatimes.com/technology/tech-news/as-fears-of-cyber-attacks-on-banks-power-and-water-plants-and-other-critical-infrastructure-brought-top-execs-from-jpmorgan-chase-goldman-sachs-and-other-companies-to-white-house-ibm-ceo-sees-them-as-a-worry-but-not-as-/articleshow/136698366.cms)",
+"name": "The Indian Express",
+"url": "[https://indianexpress.com/section/technology/](https://indianexpress.com/section/technology/)",
 "source_type": "news",
-"published_at": "2026-12-13T15:21:00+05:30"
+"published_at": "2026-12-16T13:00:00+05:30"
 }
 ]
 },
 {
 "rank": 6,
-"title": "Rivian Details AI-First Autonomy Progress and OpenAI GPT-Live Vehicle Integration",
-"summary": "Rivian showcased its AI-driven autonomous driving progress during media demonstrations and confirmed plans to integrate OpenAI's GPT-Live voice model alongside Anthropic's Claude into its vehicle software platform.",
-"published_at": "2026-12-13T22:35:00+05:30",
-"category": "AI",
-"popularity_basis": "Significant automotive technology milestone combining autonomous driving and in-cabin generative AI.",
+"title": "Michigan Sues Meta Over Allegedly Profiting From Scam Advertisements",
+"summary": "The state of Michigan filed a lawsuit accusing Meta of knowingly profiting from fraudulent advertisements on its platforms. The legal action adds to growing state-level regulatory scrutiny of social media ad moderation.",
+"published_at": "2026-12-16T15:00:00+05:30",
+"category": "Regulation",
+"popularity_basis": "Notable legal challenge targeting a major social media platform's core revenue model.",
 "sources": [
 {
-"name": "TechCrunch",
-"url": "[https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/](https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/)",
+"name": "The Indian Express",
+"url": "[https://indianexpress.com/section/technology/](https://indianexpress.com/section/technology/)",
 "source_type": "news",
-"published_at": "2026-12-13T22:35:00+05:30"
+"published_at": "2026-12-16T15:00:00+05:30"
 }
 ]
 },
 {
 "rank": 7,
-"title": "TCS Launches 10th Global Gemini Experience Center With Google Cloud",
-"summary": "Tata Consultancy Services announced its 10th global Gemini Experience Center—and its first in the UK, Ireland, and Europe—in partnership with Google Cloud to accelerate enterprise adoption of agentic AI.",
-"published_at": "2026-12-14T12:55:00+05:30",
+"title": "India IT Sector Hits Record $6.6 Billion M&A Boom Driven by AI",
+"summary": "India's IT and ITeS sector recorded $6.6 billion in mergers and acquisitions in 2026, nearly tripling 2025 levels. Firms including Coforge, ITC Infotech, and HCLTech drove the surge to rapidly expand their AI engineering capabilities.",
+"published_at": "2026-12-16T06:00:00+05:30",
 "category": "Enterprise Software",
-"popularity_basis": "Notable enterprise AI infrastructure expansion backed by a formal regulatory filing.",
+"popularity_basis": "High financial significance showing structural consolidation in the global IT services market.",
 "sources": [
 {
-"name": "HDFC SKY",
-"url": "[https://hdfcsky.com/news/upper-lower-circuit-stocks-december-14-2026-at-12-pm](https://hdfcsky.com/news/upper-lower-circuit-stocks-december-14-2026-at-12-pm)",
+"name": "Gadgets Now",
+"url": "[https://gadgetsnow.indiatimes.com/tech-news/from-coforge-to-itc-infotech-whats-behind-indias-record-6-6-billion-it-deal-boom-as-ai-surges/articleshow/136790876.cms](https://gadgetsnow.indiatimes.com/tech-news/from-coforge-to-itc-infotech-whats-behind-indias-record-6-6-billion-it-deal-boom-as-ai-surges/articleshow/136790876.cms)",
 "source_type": "news",
-"published_at": "2026-12-14T12:55:00+05:30"
+"published_at": "2026-12-16T06:00:00+05:30"
 }
 ]
 },
 {
 "rank": 8,
-"title": "Research Nonprofit C4ADS Uncovers Further Intermediaries in Megaspeed Chip Diversion Probe",
-"summary": "Washington-based nonprofit C4ADS identified additional intermediary entities in transshipment networks linked to Megaspeed, signaling broader illicit pathways used to circumvent export restrictions on advanced hardware.",
-"published_at": "2026-12-14T00:16:00+05:30",
-"category": "Semiconductors",
-"popularity_basis": "Direct relevance to ongoing semiconductor export-control enforcement and supply-chain tracking.",
+"title": "British Sign Language Adds 100 New AI Terms Including Deepfake and AI Slop",
+"summary": "British Sign Language officially adopted 100 new AI-related signs, including terms for deepfake, AI slop, and machine learning. The update allows deaf users to discuss emerging technology without fingerspelling complex phrases.",
+"published_at": "2026-12-16T16:38:00+05:30",
+"category": "AI",
+"popularity_basis": "Widely shared cultural and accessibility milestone reflecting AI's mainstream linguistic impact.",
 "sources": [
 {
-"name": "TechCrunch",
-"url": "[https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/](https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/)",
+"name": "The Guardian",
+"url": "[https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language](https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language)",
 "source_type": "news",
-"published_at": "2026-12-14T00:16:00+05:30"
-}
-]
-},
-{
-"rank": 9,
-"title": "Kazakhstan and Fortinet Sign Cybersecurity and AI Infrastructure Protection Agreement",
-"summary": "Kazakhstan's Ministry of Artificial Intelligence and Digital Development signed a memorandum of understanding with Fortinet alongside the G20 Summit in Miami to strengthen AI security and critical digital infrastructure protection.",
-"published_at": "2026-12-13T20:54:00+05:30",
-"category": "Cybersecurity",
-"popularity_basis": "International public-private cybersecurity agreement tied to national AI infrastructure.",
-"sources": [
-{
-"name": "Qazinform News Agency",
-"url": "[https://qazinform.com/news/kazakhstan-us-company-fortinet-sign-deal-to-strengthen-cybersecurity-cooperation-7da730](https://qazinform.com/news/kazakhstan-us-company-fortinet-sign-deal-to-strengthen-cybersecurity-cooperation-7da730)",
-"source_type": "news",
-"published_at": "2026-12-13T20:54:00+05:30"
-}
-]
-},
-{
-"rank": 10,
-"title": "AI Materials Discovery Startup Kairos Materials Funding Approaches $100 Million",
-"summary": "Kairos Materials has raised nearly $100 million to accelerate AI-driven discovery of novel industrial materials, reflecting sustained venture capital appetite for scientific foundation models.",
-"published_at": "2026-12-13T22:30:00+05:30",
-"category": "Startups",
-"popularity_basis": "Substantial funding milestone in applied AI for scientific and industrial research.",
-"sources": [
-{
-"name": "TMC Insight",
-"url": "[https://insight.tmcnet.com/insight/ai-materials-discovery-funding-reaches-nearly-100-million-2eeae8](https://insight.tmcnet.com/insight/ai-materials-discovery-funding-reaches-nearly-100-million-2eeae8)",
-"source_type": "news",
-"published_at": "2026-12-13T22:30:00+05:30"
+"published_at": "2026-12-16T16:38:00+05:30"
 }
 ]
 }
