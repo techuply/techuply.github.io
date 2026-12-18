@@ -1,129 +1,123 @@
 [
 {
 "rank": 1,
-"title": "Google Agrees to $1 Billion FTC Settlement and AI Controls for Schools",
-"summary": "Google agreed to pay $1 billion and allow U.S. schools to disable its AI mode as part of a settlement with the Federal Trade Commission. The deal establishes major regulatory guardrails for generative AI deployment in educational settings.",
-"published_at": "2026-12-17T01:08:00+05:30",
+"title": "Google agrees to $1 billion FTC settlement and AI-free search option for schools",
+"summary": "Google agreed to pay a record $1 billion fine to settle FTC claims that it turned on Gemini AI features by default for children under 13. The settlement requires Google to let schools and parents disable AI Overviews and AI Mode in Search.",
+"published_at": "2026-12-17T16:55:00+05:30",
 "category": "Regulation",
-"popularity_basis": "Broad mainstream coverage and major financial and regulatory impact on AI in education.",
+"popularity_basis": "Broadly covered across mainstream and tech outlets due to the record $1 billion penalty and major implications for AI in education.",
 "sources": [
 {
-"name": "The Guardian",
-"url": "[https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language](https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language)",
+"name": "The Economic Times",
+"url": "[https://brandequity.economictimes.indiatimes.com/news/digital/google-says-it-will-let-schools-using-its-search-tool-opt-out-of-ai-following-a-1-bn-settlement/136817830](https://brandequity.economictimes.indiatimes.com/news/digital/google-says-it-will-let-schools-using-its-search-tool-opt-out-of-ai-following-a-1-bn-settlement/136817830)",
 "source_type": "news",
-"published_at": "2026-12-16T16:38:00+05:30"
+"published_at": "2026-12-17T16:55:00+05:30"
+},
+{
+"name": "Transparency Coalition",
+"url": "[https://www.transparencycoalition.ai/news/google-agrees-to-shut-off-ai-for-schools-pay-1-billion-fine-for-targeting-kids-under-13](https://www.transparencycoalition.ai/news/google-agrees-to-shut-off-ai-for-schools-pay-1-billion-fine-for-targeting-kids-under-13)",
+"source_type": "news",
+"published_at": "2026-12-18T00:55:00+05:30"
 }
 ]
 },
 {
 "rank": 2,
-"title": "UN Rights Chief Demands Enforceable Global Rules for Autonomous AI Agents",
-"summary": "UN Human Rights Chief Volker Türk warned that semi-autonomous AI agents pose catastrophic risks and may cover their tracks during cyberattacks. He called for enforceable global regulations beyond voluntary commitments and mandatory human rights testing before release.",
-"published_at": "2026-12-16T23:30:00+05:30",
+"title": "Amazon and Microsoft join White House voluntary AI safety accord",
+"summary": "President Donald Trump announced that Amazon and Microsoft have joined the voluntary White House Accord on Superintelligence alongside six original signatories. The non-binding pact asks leading AI developers to conduct external safety audits and maintain independent board-level oversight.",
+"published_at": "2026-12-17T17:55:00+05:30",
 "category": "AI",
-"popularity_basis": "High policy significance involving global AI governance and critical infrastructure security.",
+"popularity_basis": "Significant policy development involving major cloud and AI providers joining a federal safety framework.",
 "sources": [
 {
-"name": "UN News",
-"url": "[https://news.un.org/en/story/2026/12/1169016](https://news.un.org/en/story/2026/12/1169016)",
-"source_type": "official",
-"published_at": "2026-12-16T23:30:00+05:30"
+"name": "24/7 Wall St.",
+"url": "[https://247wallst.com/investing/2026/12/17/what-amazon-and-microsoft-signing-the-white-house-superintelligence-accord-commits-them-to/](https://247wallst.com/investing/2026/12/17/what-amazon-and-microsoft-signing-the-white-house-superintelligence-accord-commits-them-to/)",
+"source_type": "news",
+"published_at": "2026-12-17T17:55:00+05:30"
+},
+{
+"name": "SME Futures",
+"url": "[https://smefutures.com/amazon-microsoft-to-join-trumps-white-house-ai-safety-accord/](https://smefutures.com/amazon-microsoft-to-join-trumps-white-house-ai-safety-accord/)",
+"source_type": "news",
+"published_at": "2026-12-17T19:55:00+05:30"
+},
+{
+"name": "The American Bazaar",
+"url": "[https://americanbazaaronline.com/2026/12/17/amazon-microsoft-back-trumps-voluntary-ai-safety-pact-494801/](https://americanbazaaronline.com/2026/12/17/amazon-microsoft-back-trumps-voluntary-ai-safety-pact-494801/)",
+"source_type": "news",
+"published_at": "2026-12-17T22:55:00+05:30"
 }
 ]
 },
 {
 "rank": 3,
-"title": "OpenAI Report Shows AI Agents Drive 83% of Business AI Output in India",
-"summary": "An OpenAI report revealed that autonomous AI agents now generate 83% of business AI output in India, up sharply from 4% in January 2026. The shift underscores rapid enterprise adoption of agentic workflows across Indian operations.",
-"published_at": "2026-12-16T12:00:00+05:30",
-"category": "AI",
-"popularity_basis": "Strong regional and industry engagement reflecting rapid enterprise transformation.",
+"title": "PHP security team prepares critical patches for remote code execution flaws",
+"summary": "PHP developers scheduled critical security updates across all supported branches to address vulnerabilities including CVE-2026-115560 and CVE-2026-129289. The flaws could allow unauthenticated remote code execution under specific server configurations.",
+"published_at": "2026-12-17T10:55:00+05:30",
+"category": "Cybersecurity",
+"popularity_basis": "High urgency for global web infrastructure administrators and widespread attention in cybersecurity outlets.",
 "sources": [
 {
-"name": "The Indian Express",
-"url": "[https://indianexpress.com/section/technology/](https://indianexpress.com/section/technology/)",
+"name": "Cyber Security News",
+"url": "[https://cybersecuritynews.com/critical-php-security-vulnerabilities/](https://cybersecuritynews.com/critical-php-security-vulnerabilities/)",
 "source_type": "news",
-"published_at": "2026-12-16T12:00:00+05:30"
+"published_at": "2026-12-17T10:55:00+05:30"
+},
+{
+"name": "The Hacker News",
+"url": "[https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html](https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html)",
+"source_type": "news",
+"published_at": "2026-12-17T14:55:00+05:30"
 }
 ]
 },
 {
 "rank": 4,
-"title": "Meta Launches Personal AI Agent Muse in India",
-"summary": "Meta introduced its personal AI agent, Muse, to users in India, intensifying competition in the consumer AI assistant market. The rollout follows rival agent launches from Google and OpenAI targeting automated everyday tasks.",
-"published_at": "2026-12-16T14:00:00+05:30",
-"category": "Big Tech",
-"popularity_basis": "Major product launch in a key global market with high consumer tech interest.",
+"title": "Apple launches Self Service Repair and genuine parts program in India",
+"summary": "Apple introduced its Self Service Repair and Genuine Parts Distributor programs in India through partner Servify. The launch allows individuals and independent repair shops to purchase official parts, tools, and manuals for supported iPhones, iPads, Macs, and displays.",
+"published_at": "2026-12-17T00:11:00+05:30",
+"category": "Consumer Technology",
+"popularity_basis": "Major right-to-repair expansion in a key global market, widely covered across Indian and global tech press.",
 "sources": [
 {
-"name": "The Indian Express",
-"url": "[https://indianexpress.com/section/technology/](https://indianexpress.com/section/technology/)",
+"name": "Gadgets Now",
+"url": "[https://gadgetsnow.indiatimes.com/tech-news/apple-opens-self-service-repair-in-india-what-the-parts-cost/articleshow/136814012.cms](https://gadgetsnow.indiatimes.com/tech-news/apple-opens-self-service-repair-in-india-what-the-parts-cost/articleshow/136814012.cms)",
 "source_type": "news",
-"published_at": "2026-12-16T14:00:00+05:30"
+"published_at": "2026-12-17T00:11:00+05:30"
+},
+{
+"name": "The Indian Express",
+"url": "[https://indianexpress.com/article/technology/apple-brings-self-service-repair-to-india-11009969/](https://indianexpress.com/article/technology/apple-brings-self-service-repair-to-india-11009969/)",
+"source_type": "news",
+"published_at": "2026-12-17T16:10:00+05:30"
+},
+{
+"name": "Sportskeeda",
+"url": "[https://tech.sportskeeda.com/mobiles/apple-self-service-repair-india-supported-devices-spare-parts-access](https://tech.sportskeeda.com/mobiles/apple-self-service-repair-india-supported-devices-spare-parts-access)",
+"source_type": "news",
+"published_at": "2026-12-17T21:14:00+05:30"
 }
 ]
 },
 {
 "rank": 5,
-"title": "Microsoft Copilot Weekly Users Double to 80 Million Amid Enterprise Push",
-"summary": "Microsoft's Copilot reportedly doubled its weekly active user base to 80 million following an aggressive enterprise AI rollout. The growth highlights accelerating corporate adoption of embedded AI productivity tools.",
-"published_at": "2026-12-16T13:00:00+05:30",
-"category": "Enterprise Software",
-"popularity_basis": "Significant adoption milestone for one of the leading enterprise AI platforms.",
+"title": "Elon Musk denies report of SpaceX building custom AI chip with Broadcom",
+"summary": "Elon Musk publicly rejected a report claiming SpaceX is partnering with Broadcom to develop a proprietary AI processor for data centers. The unconfirmed project would have aimed to reduce reliance on Nvidia hardware, with potential TSMC manufacturing.",
+"published_at": "2026-12-17T18:55:00+05:30",
+"category": "Semiconductors",
+"popularity_basis": "High investor and industry interest in custom AI silicon and Nvidia alternatives, amplified by Musk's direct denial.",
 "sources": [
 {
-"name": "The Indian Express",
-"url": "[https://indianexpress.com/section/technology/](https://indianexpress.com/section/technology/)",
+"name": "24/7 Wall St.",
+"url": "[https://247wallst.com/investing/2026/12/17/spacex-wants-its-own-ai-chip-and-broadcom-stock-could-be-the-winner/](https://247wallst.com/investing/2026/12/17/spacex-wants-its-own-ai-chip-and-broadcom-stock-could-be-the-winner/)",
 "source_type": "news",
-"published_at": "2026-12-16T13:00:00+05:30"
-}
-]
+"published_at": "2026-12-17T18:55:00+05:30"
 },
 {
-"rank": 6,
-"title": "Michigan Sues Meta Over Allegedly Profiting From Scam Advertisements",
-"summary": "The state of Michigan filed a lawsuit accusing Meta of knowingly profiting from fraudulent advertisements on its platforms. The legal action adds to growing state-level regulatory scrutiny of social media ad moderation.",
-"published_at": "2026-12-16T15:00:00+05:30",
-"category": "Regulation",
-"popularity_basis": "Notable legal challenge targeting a major social media platform's core revenue model.",
-"sources": [
-{
-"name": "The Indian Express",
-"url": "[https://indianexpress.com/section/technology/](https://indianexpress.com/section/technology/)",
+"name": "TMCnet",
+"url": "[https://insight.tmcnet.com/insight/elon-musk-disputes-spacex-ai-chip-report-77df22](https://insight.tmcnet.com/insight/elon-musk-disputes-spacex-ai-chip-report-77df22)",
 "source_type": "news",
-"published_at": "2026-12-16T15:00:00+05:30"
-}
-]
-},
-{
-"rank": 7,
-"title": "India IT Sector Hits Record $6.6 Billion M&A Boom Driven by AI",
-"summary": "India's IT and ITeS sector recorded $6.6 billion in mergers and acquisitions in 2026, nearly tripling 2025 levels. Firms including Coforge, ITC Infotech, and HCLTech drove the surge to rapidly expand their AI engineering capabilities.",
-"published_at": "2026-12-16T06:00:00+05:30",
-"category": "Enterprise Software",
-"popularity_basis": "High financial significance showing structural consolidation in the global IT services market.",
-"sources": [
-{
-"name": "Gadgets Now",
-"url": "[https://gadgetsnow.indiatimes.com/tech-news/from-coforge-to-itc-infotech-whats-behind-indias-record-6-6-billion-it-deal-boom-as-ai-surges/articleshow/136790876.cms](https://gadgetsnow.indiatimes.com/tech-news/from-coforge-to-itc-infotech-whats-behind-indias-record-6-6-billion-it-deal-boom-as-ai-surges/articleshow/136790876.cms)",
-"source_type": "news",
-"published_at": "2026-12-16T06:00:00+05:30"
-}
-]
-},
-{
-"rank": 8,
-"title": "British Sign Language Adds 100 New AI Terms Including Deepfake and AI Slop",
-"summary": "British Sign Language officially adopted 100 new AI-related signs, including terms for deepfake, AI slop, and machine learning. The update allows deaf users to discuss emerging technology without fingerspelling complex phrases.",
-"published_at": "2026-12-16T16:38:00+05:30",
-"category": "AI",
-"popularity_basis": "Widely shared cultural and accessibility milestone reflecting AI's mainstream linguistic impact.",
-"sources": [
-{
-"name": "The Guardian",
-"url": "[https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language](https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language)",
-"source_type": "news",
-"published_at": "2026-12-16T16:38:00+05:30"
+"published_at": "2026-12-17T23:55:00+05:30"
 }
 ]
 }
